@@ -1,0 +1,72 @@
+[
+  {
+    "id": "PAT-1001",
+    "name": "Kavya Sharma",
+    "dob": "1989-04-14",
+    "gender": "Female",
+    "phone": "+91 98490 11234",
+    "email": "kavya.sharma@example.com",
+    "address": "Flat 402, Lotus Enclave, Road No. 10, Banjara Hills, Hyderabad, Telangana 500034",
+    "emergencyContactName": "Siddharth Sharma",
+    "emergencyContactPhone": "+91 98490 11235",
+    "bloodGroup": "O+",
+    "active": true,
+    "registeredAt": "2025-08-12"
+  },
+  {
+    "id": "PAT-1002",
+    "name": "Rameshwar Naidu",
+    "dob": "1976-11-03",
+    "gender": "Male",
+    "phone": "+91 98480 44210",
+    "email": "rameshwar.naidu@example.com",
+    "address": "Plot 18, Road No. 45, Jubilee Hills, Hyderabad, Telangana 500033",
+    "emergencyContactName": "Lakshmi Naidu",
+    "emergencyContactPhone": "+91 98480 44211",
+    "bloodGroup": "A+",
+    "active": true,
+    "registeredAt": "2025-11-05"
+  },
+  {
+    "id": "PAT-1003",
+    "name": "Divya Menon",
+    "dob": "1994-07-22",
+    "gender": "Female",
+    "phone": "+91 99081 30042",
+    "email": "divya.menon@example.com",
+    "address": "Apt 8B, Cyber Meadows, Madhapur, Hyderabad, Telangana 500081",
+    "emergencyContactName": "Arjun Menon",
+    "emergencyContactPhone": "+91 99081 30043",
+    "bloodGroup": "B+",
+    "active": true,
+    "registeredAt": "2026-02-19"
+  },
+  {
+    "id": "PAT-1004",
+    "name": "Ayaan Siddiqui",
+    "dob": "2018-03-09",
+    "gender": "Male",
+    "phone": "+91 97014 91820",
+    "email": "parent.siddiqui@example.com",
+    "address": "House 6-3-248, Begumpet Main Road, Hyderabad, Telangana 500016",
+    "emergencyContactName": "Sana Siddiqui",
+    "emergencyContactPhone": "+91 97014 91821",
+    "bloodGroup": "A-",
+    "active": true,
+    "registeredAt": "2026-06-14"
+  },
+  {
+    "id": "PAT-1005",
+    "name": "Padmavathi Reddy",
+    "dob": "1964-09-28",
+    "gender": "Female",
+    "phone": "+91 98662 71190",
+    "email": "padmavathi.reddy@example.com",
+    "address": "Villa 24, Botanical Enclave, Gachibowli, Hyderabad, Telangana 500032",
+    "emergencyContactName": "Venkat Reddy",
+    "emergencyContactPhone": "+91 98662 71191",
+    "bloodGroup": "AB+",
+    "active": true,
+    "registeredAt": "2026-09-01"
+  }
+]

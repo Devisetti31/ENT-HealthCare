@@ -1,0 +1,44 @@
+[
+  {
+    "id": "FAQ-1",
+    "category": "Appointments",
+    "question": "How do I book an appointment with a specific ENT specialist?",
+    "answer": "Click 'Book Appointment' in the top navigation bar, select the relevant ENT department (Ear, Nose, Throat, or Pediatric ENT), choose your preferred specialist, and select an open date and time slot. You will receive an immediate confirmation ID."
+  },
+  {
+    "id": "FAQ-2",
+    "category": "Appointments",
+    "question": "Can I reschedule or cancel an appointment after booking?",
+    "answer": "Yes. Sign in to the Patient Portal or use the Appointment Lookup panel on the booking page to reschedule to another open slot or cancel your visit at least 4 hours prior to your scheduled time."
+  },
+  {
+    "id": "FAQ-3",
+    "category": "Ear Care",
+    "question": "When should I seek an in-person ear examination instead of using over-the-counter drops?",
+    "answer": "If you experience sudden hearing loss, ear discharge, severe pain, dizziness, or suspect a perforated eardrum, avoid inserting drops or cotton swabs and schedule a prompt clinical otoscopy evaluation."
+  },
+  {
+    "id": "FAQ-4",
+    "category": "Ear Care",
+    "question": "How is ear wax removed safely at the clinic?",
+    "answer": "Our otology specialists use gentle binocular microscopy with precision micro-suction or specialized curettes, avoiding high-pressure water irrigation when the eardrum history is uncertain."
+  },
+  {
+    "id": "FAQ-5",
+    "category": "Nose & Sinus",
+    "question": "What happens during a diagnostic nasal endoscopy?",
+    "answer": "A thin, flexible fiberoptic or rigid endoscope with a gentle topical anesthetic spray is used to inspect the nasal passages, septum, and sinus drainage pathways. The exam typically takes under five minutes in the clinic."
+  },
+  {
+    "id": "FAQ-6",
+    "category": "Throat & Sleep",
+    "question": "Do you offer evaluations for snoring and obstructive sleep apnea?",
+    "answer": "Yes. Our Laryngology & Sleep team conducts full upper-airway assessments, coordinates home or overnight sleep studies, and discusses conservative, dental appliance, CPAP, or surgical options based on findings."
+  },
+  {
+    "id": "FAQ-7",
+    "category": "Billing & Insurance",
+    "question": "Are online portal invoices and payments real in this demonstration?",
+    "answer": "No. This web application is a frontend-only clinical workflow demonstration. All invoices, payments, and receipts are simulated locally in your browser without connecting to real payment processors."
+  }
+]

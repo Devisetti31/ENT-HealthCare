@@ -1,0 +1,213 @@
+[
+  {
+    "id": "doc-1",
+    "name": "Dr. Arvind Reddy",
+    "qualification": "MS (ENT), Fellowship in Otology & Cochlear Implants",
+    "specialization": "Senior Otologist & Cochlear Implant Surgeon",
+    "departmentId": "dept-ear",
+    "experienceYears": 18,
+    "consultationFee": 1400,
+    "availableDays": ["Monday", "Tuesday", "Wednesday", "Friday"],
+    "consultationHours": "09:00 AM - 04:30 PM",
+    "timeSlots": ["09:00 AM", "09:30 AM", "10:00 AM", "10:30 AM", "11:30 AM", "02:00 PM", "02:30 PM", "03:30 PM"],
+    "unavailableDates": ["2026-12-25", "2027-01-01"],
+    "active": true,
+    "languages": ["English", "Telugu", "Hindi"],
+    "location": "Banjara Hills Campus - Block A, Suite 204, Hyderabad",
+    "bio": "Dr. Arvind Reddy leads the Otology & Audiology division at Aurelia ENT Hospital, Banjara Hills, Hyderabad. With 18 years of surgical and clinical experience across Telangana, he focuses on microsurgical ear reconstruction, chronic ear infections, balance testing, and adult/pediatric cochlear implantation.",
+    "education": [
+      "MBBS, Osmania Medical College, Hyderabad",
+      "MS (Otorhinolaryngology), PGIMER Chandigarh",
+      "Fellowship in Neurotology & Skull Base Surgery"
+    ],
+    "avatar": "/src/assets/images/doctor_otologist_1797933772628.jpg",
+    "rating": 4.9,
+    "reviewCount": 142,
+    "feedback": [
+      {
+        "id": "fb-1",
+        "patientName": "Srinivas Rao",
+        "rating": 5,
+        "comment": "Dr. Reddy explained my audiogram clearly and walked me through all non-surgical and hearing support options at the Banjara Hills clinic without rushing.",
+        "date": "2026-11-18"
+      },
+      {
+        "id": "fb-2",
+        "patientName": "Karthik Varma",
+        "rating": 5,
+        "comment": "After months of recurring vertigo, the vestibular workup and canalith repositioning resolved my dizziness within two visits.",
+        "date": "2026-10-29"
+      }
+    ]
+  },
+  {
+    "id": "doc-2",
+    "name": "Dr. Ananya Deshmukh",
+    "qualification": "MS (ENT), DNB, Rhinology Fellowship",
+    "specialization": "Rhinology & Endoscopic Sinus Specialist",
+    "departmentId": "dept-nose",
+    "experienceYears": 14,
+    "consultationFee": 1200,
+    "availableDays": ["Monday", "Wednesday", "Thursday", "Saturday"],
+    "consultationHours": "09:30 AM - 05:00 PM",
+    "timeSlots": ["09:30 AM", "10:00 AM", "11:00 AM", "11:30 AM", "01:30 PM", "02:30 PM", "03:00 PM", "04:00 PM"],
+    "unavailableDates": ["2026-12-25"],
+    "active": true,
+    "languages": ["English", "Telugu", "Hindi", "Marathi"],
+    "location": "Banjara Hills Campus - Block B, Suite 212, Hyderabad",
+    "bio": "Dr. Ananya Deshmukh specializes in chronic sinusitis, nasal polyps, deviated septum correction, and functional nasal airway restoration using minimally invasive image-guided endoscopic techniques in Hyderabad.",
+    "education": [
+      "MBBS, Gandhi Medical College, Secunderabad",
+      "MS (ENT), AIIMS New Delhi",
+      "Fellowship in Advanced Rhinology & Anterior Skull Base"
+    ],
+    "avatar": "/src/assets/images/doctor_rhinologist_1797933775023.jpg",
+    "rating": 4.9,
+    "reviewCount": 118,
+    "feedback": [
+      {
+        "id": "fb-3",
+        "patientName": "Farha Begum",
+        "rating": 5,
+        "comment": "My nasal breathing improved dramatically after Dr. Deshmukh diagnosed my chronic polyp recurrence and tailored a clear care plan.",
+        "date": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "doc-3",
+    "name": "Dr. Vikramaditya Kulkarni",
+    "qualification": "MS (ENT), PhD, Fellowship in Laryngology",
+    "specialization": "Laryngologist, Voice & Sleep Apnea Specialist",
+    "departmentId": "dept-throat",
+    "experienceYears": 21,
+    "consultationFee": 1500,
+    "availableDays": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "consultationHours": "08:30 AM - 04:00 PM",
+    "timeSlots": ["08:30 AM", "09:00 AM", "10:00 AM", "11:00 AM", "01:30 PM", "02:00 PM", "03:00 PM", "03:30 PM"],
+    "unavailableDates": ["2026-12-25", "2026-12-31"],
+    "active": true,
+    "languages": ["English", "Telugu", "Hindi"],
+    "location": "Banjara Hills Campus - Block A, Suite 305, Hyderabad",
+    "bio": "Dr. Vikramaditya Kulkarni directs the Voice, Swallowing & Sleep Disorders clinic at our Hyderabad campus. He utilizes high-definition videostroboscopy and multidisciplinary sleep diagnostics for vocal artists, teachers, and patients experiencing airway or swallowing difficulty.",
+    "education": [
+      "MBBS, Nizam's Institute of Medical Sciences Affiliate, Hyderabad",
+      "MS (Head & Neck Surgery), CMC Vellore",
+      "Clinical Fellowship in Laryngology & Care of the Professional Voice"
+    ],
+    "avatar": "/src/assets/images/doctor_laryngologist_1797933772828.jpg",
+    "rating": 4.8,
+    "reviewCount": 96,
+    "feedback": [
+      {
+        "id": "fb-4",
+        "patientName": "Raghavendra Prasad",
+        "rating": 5,
+        "comment": "In-office stroboscopy showed my vocal cord strain right away. Voice therapy and medical care got me back to university lecturing in Hyderabad.",
+        "date": "2026-11-11"
+      }
+    ]
+  },
+  {
+    "id": "doc-4",
+    "name": "Dr. Meenakshi Iyer",
+    "qualification": "MS (ENT), Fellowship in Pediatric Otolaryngology",
+    "specialization": "Pediatric ENT & Middle Ear Specialist",
+    "departmentId": "dept-pediatric",
+    "experienceYears": 11,
+    "consultationFee": 1000,
+    "availableDays": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+    "consultationHours": "09:00 AM - 04:00 PM",
+    "timeSlots": ["09:00 AM", "09:30 AM", "10:30 AM", "11:00 AM", "01:00 PM", "02:00 PM", "02:30 PM", "03:30 PM"],
+    "unavailableDates": ["2026-12-25"],
+    "active": true,
+    "languages": ["English", "Telugu", "Tamil", "Hindi"],
+    "location": "Banjara Hills Campus - Block C, Suite 108, Hyderabad",
+    "bio": "Dr. Meenakshi Iyer provides compassionate ENT care for children and families across Hyderabad, focusing on recurrent ear infections, pediatric tonsil and adenoid evaluation, airway noisiness, and gentle ear wax micro-suction.",
+    "education": [
+      "MBBS, Madras Medical College",
+      "MS (Otolaryngology), JIPMER Puducherry",
+      "Fellowship in Pediatric Otolaryngology"
+    ],
+    "avatar": "/src/assets/images/doctor_pediatric_ent_1797933774395.jpg",
+    "rating": 5.0,
+    "reviewCount": 164,
+    "feedback": [
+      {
+        "id": "fb-5",
+        "patientName": "Swathi Nallamothu",
+        "rating": 5,
+        "comment": "Our 6-year-old wasn't anxious at all. Dr. Iyer showed him the gentle video otoscope on screen first and answered every question.",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "doc-5",
+    "name": "Dr. Priya Nair",
+    "qualification": "MS (ENT), AuD Advisory, Otology & Tinnitus Specialist",
+    "specialization": "Audiological Medicine & Tinnitus Specialist",
+    "departmentId": "dept-ear",
+    "experienceYears": 9,
+    "consultationFee": 1100,
+    "availableDays": ["Monday", "Tuesday", "Thursday", "Saturday"],
+    "consultationHours": "10:00 AM - 05:30 PM",
+    "timeSlots": ["10:00 AM", "10:30 AM", "11:30 AM", "01:30 PM", "02:30 PM", "03:30 PM", "04:30 PM"],
+    "unavailableDates": ["2026-12-25"],
+    "active": true,
+    "languages": ["English", "Hindi", "Telugu", "Malayalam"],
+    "location": "Banjara Hills Campus - Block A, Suite 209, Hyderabad",
+    "bio": "Dr. Priya Nair combines medical otology with comprehensive diagnostic audiology at our Hyderabad hearing lab, focusing on tinnitus habituation programs, sudden sensorineural hearing loss evaluation, and custom hearing aid fitting.",
+    "education": [
+      "MBBS, Amrita Institute of Medical Sciences",
+      "MS (Otolaryngology), Kasturba Medical College Manipal",
+      "Advanced Certificate in Clinical Tinnitus & Vestibular Audiology"
+    ],
+    "avatar": "/src/assets/images/doctor_audiology_female_1797935623938.jpg",
+    "rating": 4.8,
+    "reviewCount": 74,
+    "feedback": [
+      {
+        "id": "fb-6",
+        "patientName": "Zafar Siddiqui",
+        "rating": 5,
+        "comment": "Very thorough tinnitus assessment and practical sound-enrichment guidance that helped my sleep immediately.",
+        "date": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "doc-6",
+    "name": "Dr. Rohan Kapoor",
+    "qualification": "MS (ENT), Fellowship in Sleep Surgery & Facial Plastic ENT",
+    "specialization": "Sleep Apnea, Snoring & Functional Rhinoplasty",
+    "departmentId": "dept-nose",
+    "experienceYears": 13,
+    "consultationFee": 1350,
+    "availableDays": ["Tuesday", "Wednesday", "Friday", "Saturday"],
+    "consultationHours": "09:00 AM - 05:00 PM",
+    "timeSlots": ["09:00 AM", "10:00 AM", "11:00 AM", "01:30 PM", "02:30 PM", "03:30 PM", "04:00 PM"],
+    "unavailableDates": ["2026-12-25"],
+    "active": true,
+    "languages": ["English", "Hindi", "Urdu", "Telugu"],
+    "location": "Banjara Hills Campus - Block B, Suite 218, Hyderabad",
+    "bio": "Dr. Rohan Kapoor focuses on nasal valve reconstruction, functional rhinoplasty, drug-induced sleep endoscopy, and multi-level airway care for snoring and obstructive sleep apnea in Hyderabad.",
+    "education": [
+      "MBBS, Maulana Azad Medical College, New Delhi",
+      "MS (ENT), KEM Hospital Mumbai",
+      "Fellowship in Sleep Surgery & Nasal Airway Reconstruction"
+    ],
+    "avatar": "/src/assets/images/doctor_sleep_male_1797935625375.jpg",
+    "rating": 4.9,
+    "reviewCount": 89,
+    "feedback": [
+      {
+        "id": "fb-7",
+        "patientName": "Mahesh Goud",
+        "rating": 5,
+        "comment": "Clear explanation of my nasal valve collapse and sleep study findings. Balanced medical advice with no rush.",
+        "date": "2026-12-05"
+      }
+    ]
+  }
+]

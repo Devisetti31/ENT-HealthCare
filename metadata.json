@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia ENT Hospital & Clinic",
+  "description": "Comprehensive Ear, Nose & Throat specialist hospital platform with public healthcare portal, appointment booking, and Patient, Doctor, Receptionist, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

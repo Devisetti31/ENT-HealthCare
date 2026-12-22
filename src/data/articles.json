@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ART-1",
+    "slug": "protecting-hearing-in-noisy-environments",
+    "title": "Protecting Your Hearing in Busy Urban Commutes",
+    "category": "Hearing Care",
+    "author": "Dr. Arvind Reddy, MS (ENT)",
+    "publishedDate": "2026-12-04",
+    "readTime": "4 min read",
+    "excerpt": "How cumulative decibel exposure in daily Hyderabad traffic affects inner-ear hair cells and practical steps to safeguard long-term hearing clarity.",
+    "content": [
+      "Sound levels above 85 decibels—comparable to heavy metro corridor traffic, construction machinery, or high-volume personal earbuds—can gradually stress delicate cochlear hair cells over time.",
+      "Audiologists recommend following the 60/60 guideline for personal audio devices: keep volume at or below 60% of maximum capacity and take listening breaks every 60 minutes.",
+      "If you notice muffled speech after crowded events, temporary ringing (tinnitus), or difficulty distinguishing consonants in busy rooms, scheduling a baseline pure-tone audiogram at our Banjara Hills clinic helps establish objective ear health measurements."
+    ]
+  },
+  {
+    "id": "ART-2",
+    "slug": "chronic-sinusitis-vs-seasonal-allergies",
+    "title": "Chronic Sinusitis vs. Seasonal Allergies: Key Differences",
+    "category": "Nose & Sinus Care",
+    "author": "Dr. Ananya Deshmukh, MS (ENT)",
+    "publishedDate": "2026-11-26",
+    "readTime": "5 min read",
+    "excerpt": "Distinguishing allergic nasal inflammation from persistent sinus ostia blockage to guide appropriate specialist evaluation.",
+    "content": [
+      "While both seasonal nasal allergies and chronic sinusitis cause congestion, their underlying triggers and symptom patterns often differ. Allergic rhinitis frequently features sneezing, itchy eyes, and clear watery discharge.",
+      "Chronic rhinosinusitis is typically characterized by facial pressure around the cheeks or forehead, reduced sense of smell, and thick nasal drainage persisting beyond twelve weeks.",
+      "An in-office nasal endoscopy allows a rhinologist to inspect the sinus drainage corridors directly and determine whether allergy testing, targeted nasal therapy, or CT imaging is warranted."
+    ]
+  },
+  {
+    "id": "ART-3",
+    "slug": "vocal-hygiene-for-speakers-and-educators",
+    "title": "Practical Vocal Hygiene for Teachers, Speakers, and Singers",
+    "category": "Throat Health",
+    "author": "Dr. Vikramaditya Kulkarni, MS, PhD",
+    "publishedDate": "2026-11-15",
+    "readTime": "4 min read",
+    "excerpt": "Daily hydration, breath support, and early warning signs of vocal fold strain that deserve a laryngologist's look.",
+    "content": [
+      "Your vocal folds vibrate hundreds of times per second during conversation. Even mild dehydration or frequent throat clearing increases surface friction and swelling.",
+      "Replacing habitual throat clearing with a gentle sip of water or a soft swallow reduces mechanical trauma to the vocal fold mucosa. Using amplification in large lecture halls also prevents vocal strain.",
+      "Any unexplained hoarseness lasting longer than two to three weeks should be evaluated by an ENT specialist using gentle laryngeal visualization."
+    ]
+  },
+  {
+    "id": "ART-4",
+    "slug": "safe-ear-wax-care-for-children-and-adults",
+    "title": "Why Cotton Swabs Worsen Ear Wax Impaction",
+    "category": "Ear Health",
+    "author": "Dr. Meenakshi Iyer, MS (ENT)",
+    "publishedDate": "2026-10-30",
+    "readTime": "3 min read",
+    "excerpt": "Understanding the ear canal's natural self-cleaning mechanism and when gentle clinical micro-suction is recommended.",
+    "content": [
+      "Ear wax (cerumen) protects the ear canal skin from moisture, dust, and bacteria. Normally, jaw movement naturally migrates older wax outward.",
+      "Inserting cotton swabs often pushes cerumen deeper against the eardrum, creating a firm plug that causes fullness, muffled hearing, or canal irritation.",
+      "When wax causes discomfort or interferes with hearing aids, clinic micro-suction under direct illumination clears the canal safely without touching the eardrum."
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dept-ear",
+    "name": "Otology & Audiology",
+    "slug": "ear",
+    "shortTitle": "Ear Care & Hearing",
+    "description": "Comprehensive evaluation and treatment for hearing loss, middle ear infections, tinnitus, balance disorders, and cochlear implants.",
+    "headDoctorId": "doc-1",
+    "floorLocation": "Block A, Level 2 · Banjara Hills",
+    "serviceCount": 8
+  },
+  {
+    "id": "dept-nose",
+    "name": "Rhinology & Sinus Surgery",
+    "slug": "nose",
+    "shortTitle": "Nose & Sinus Care",
+    "description": "Endoscopic sinus evaluation, allergy management, nasal septum correction, polyp treatment, and structural nasal care.",
+    "headDoctorId": "doc-2",
+    "floorLocation": "Block B, Level 2 · Banjara Hills",
+    "serviceCount": 7
+  },
+  {
+    "id": "dept-throat",
+    "name": "Laryngology, Voice & Sleep",
+    "slug": "throat",
+    "shortTitle": "Throat, Voice & Sleep",
+    "description": "Diagnostic videostroboscopy, swallowing therapy, tonsil care, snoring evaluation, and sleep apnea management.",
+    "headDoctorId": "doc-3",
+    "floorLocation": "Block A, Level 3 · Banjara Hills",
+    "serviceCount": 7
+  },
+  {
+    "id": "dept-pediatric",
+    "name": "Pediatric ENT & Balance",
+    "slug": "pediatric-ent",
+    "shortTitle": "Pediatric ENT",
+    "description": "Gentle, child-friendly ear, nose, and throat consultations tailored for infants, children, and adolescents.",
+    "headDoctorId": "doc-4",
+    "floorLocation": "Block C, Level 1 · Banjara Hills",
+    "serviceCount": 5
+  }
+]

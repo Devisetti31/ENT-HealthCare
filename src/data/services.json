@@ -1,0 +1,756 @@
+[
+  {
+    "id": "srv-hearing-loss",
+    "slug": "hearing-loss-treatment",
+    "name": "Hearing Loss Treatment",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Comprehensive audiological diagnostics and medical management for conductive, sensorineural, and mixed hearing changes.",
+    "overview": "Hearing loss can develop gradually with age or noise exposure, or occur suddenly due to middle ear fluid, earwax blockage, or inner ear inflammation. Our Otology & Audiology team conducts precision sound-booth testing to identify the exact type and degree of hearing change.",
+    "symptoms": [
+      "Difficulty following conversations in noisy restaurants or group settings",
+      "Frequently asking others to repeat words or speak more slowly",
+      "Muffled sound perception or feeling of fullness in one or both ears",
+      "Increasing television or phone volume higher than comfortable for family members"
+    ],
+    "causes": [
+      "Age-related cochlear hair cell changes (presbycusis) or prolonged noise exposure",
+      "Middle ear fluid accumulation, Eustachian tube dysfunction, or otosclerosis",
+      "Cerumen (ear wax) impaction or eardrum perforation",
+      "Viral inner ear inflammation or hereditary auditory conditions"
+    ],
+    "diagnosticProcedures": [
+      "Pure-Tone Audiometry & Speech Discrimination Testing in sound-treated booths",
+      "Tympanometry to evaluate eardrum mobility and middle ear pressure",
+      "Otoacoustic Emissions (OAE) and Auditory Brainstem Response (ABR) testing",
+      "Binocular microscopic otoscopy and targeted temporal bone imaging if indicated"
+    ],
+    "treatments": [
+      "Medical treatment of underlying middle ear fluid, infection, or Eustachian tube blockage",
+      "Microscopic ear canal clearing when conductive loss is caused by impaction",
+      "Custom digital hearing aid programming and real-ear verification",
+      "Microsurgical reconstruction (ossiculoplasty, stapedectomy) or cochlear implant evaluation"
+    ],
+    "specialistDoctorId": "doc-1",
+    "durationMinutes": 40,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-ear-infection",
+    "slug": "ear-infection-treatment",
+    "name": "Ear Infection Treatment",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Targeted evaluation and relief for acute otitis media, swimmer's ear (otitis externa), and recurrent pediatric ear infections.",
+    "overview": "Ear infections affect both the outer ear canal and the middle ear space behind the eardrum. Accurate microscopic inspection ensures targeted therapy while distinguishing bacterial infections from self-limiting viral congestion.",
+    "symptoms": [
+      "Throbbing earache or tenderness when touching the outer ear",
+      "Fluid drainage, itching, or warmth around the ear canal",
+      "Temporary muffled hearing or popping sensations",
+      "Fever or irritability in young children, especially when lying flat"
+    ],
+    "causes": [
+      "Upper respiratory congestion blocking the Eustachian tube",
+      "Trapped moisture in the ear canal after swimming or showering",
+      "Bacterial or fungal overgrowth in irritated ear canal skin",
+      "Enlarged adenoids contributing to recurrent fluid buildup in children"
+    ],
+    "diagnosticProcedures": [
+      "High-definition video otoscopy and pneumatic otoscopy",
+      "Microscopic debris clearance to inspect the tympanic membrane safely",
+      "Tympanometry to measure middle ear effusion",
+      "Ear canal culture swab for persistent or resistant drainage"
+    ],
+    "treatments": [
+      "Evidence-based topical ear drops or targeted oral medication when clinically indicated",
+      "Gentle micro-suction cleaning of ear canal discharge",
+      "Preventive ear hygiene and moisture protection guidance",
+      "Myringotomy and tympanostomy tube consultation for chronic recurrent cases"
+    ],
+    "specialistDoctorId": "doc-4",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-tinnitus",
+    "slug": "tinnitus-management",
+    "name": "Tinnitus Management",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Structured diagnostic evaluation and personalized habituation programs for ringing, buzzing, or pulsing ear sounds.",
+    "overview": "Tinnitus is the perception of sound without an external source. While often associated with mild hearing changes or noise exposure, unilateral or pulsatile tinnitus warrants a focused otologic workup to rule out treatable ear or vascular factors.",
+    "symptoms": [
+      "Persistent ringing, buzzing, hissing, or humming in one or both ears",
+      "Rhythmic pulsing sound synchronized with your heartbeat",
+      "Difficulty concentrating or falling asleep in quiet rooms",
+      "Heightened sensitivity to everyday environmental sounds (hyperacusis)"
+    ],
+    "causes": [
+      "Auditory nerve or cochlear hair cell sensitivity changes",
+      "Noise-induced acoustic trauma or age-related hearing shifts",
+      "Ear wax impaction, jaw joint (TMJ) tension, or middle ear stiffness",
+      "Certain medications or blood-flow variations near the temporal bone"
+    ],
+    "diagnosticProcedures": [
+      "Extended high-frequency audiometry and tinnitus pitch/loudness matching",
+      "Otoscopy and tympanometry to exclude outer or middle ear triggers",
+      "Focused neurological and cervical/TMJ physical examination",
+      "Selective MRI or vascular imaging when asymmetrical or pulsatile symptoms exist"
+    ],
+    "treatments": [
+      "Tinnitus Retraining Therapy (TRT) and cognitive habituation counseling",
+      "Customized sound-enrichment devices and masking hearing aids",
+      "Treatment of underlying ear wax, middle ear fluid, or TMJ strain",
+      "Sleep hygiene and acoustic environment optimization"
+    ],
+    "specialistDoctorId": "doc-5",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-vertigo-balance",
+    "slug": "vertigo-and-balance-disorders",
+    "name": "Vertigo and Balance Disorders",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Vestibular diagnostics and balance rehabilitation for BPPV, Meniere's disease, and inner-ear dizziness.",
+    "overview": "The inner ear houses the vestibular labyrinth, our primary balance sensor. Disruptions such as displaced otoconia crystals (BPPV) or vestibular inflammation can trigger spinning sensations and unsteadiness.",
+    "symptoms": [
+      "Brief spinning episodes triggered by rolling over in bed or looking up",
+      "Unsteadiness while walking, especially in dim lighting",
+      "Nausea, visual blurring during head turns, or motion sensitivity",
+      "Fluctuating ear fullness or hearing changes paired with dizziness"
+    ],
+    "causes": [
+      "Benign Paroxysmal Positional Vertigo (BPPV) from loose inner-ear crystals",
+      "Vestibular neuritis or labyrinthitis following viral illness",
+      "Meniere's disease involving inner-ear fluid pressure fluctuations",
+      "Vestibular migraine affecting central and peripheral balance pathways"
+    ],
+    "diagnosticProcedures": [
+      "Dix-Hallpike and supine roll positional testing with infrared video goggles",
+      "Videonystagmography (VNG) and caloric vestibular function testing",
+      "Video Head Impulse Test (vHIT) and Vestibular Evoked Myogenic Potentials (VEMP)",
+      "Comprehensive audiological testing to assess cochlear involvement"
+    ],
+    "treatments": [
+      "In-office canalith repositioning maneuvers (Epley, Semont) for BPPV",
+      "Targeted vestibular physical therapy and gaze-stabilization exercises",
+      "Dietary and medical stabilization plans for Meniere's or vestibular migraine",
+      "Fall-prevention counseling and balance monitoring"
+    ],
+    "specialistDoctorId": "doc-1",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-ear-wax",
+    "slug": "ear-wax-removal",
+    "name": "Ear Wax Removal",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Safe, painless microscopic ear wax (cerumen) removal using precision micro-suction without risky home cotton swabs.",
+    "overview": "Impacted cerumen can block sound transmission, cause aching fullness, and interfere with hearing aid performance. Our specialists remove buildup under direct binocular magnification for maximum comfort and eardrum safety.",
+    "symptoms": [
+      "Sudden or progressive muffled hearing in one or both ears",
+      "Sensation of a blocked or plugged ear after showering",
+      "Mild earache, itching, or low-pitched ringing",
+      "Hearing aid whistling (acoustic feedback) from canal obstruction"
+    ],
+    "causes": [
+      "Overuse of cotton swabs pushing wax deeper into the bony canal",
+      "Naturally narrow or curved ear canals slowing wax migration",
+      "Frequent use of earplugs, in-ear earbuds, or hearing aids",
+      "Dry skin conditions or age-related changes in wax consistency"
+    ],
+    "diagnosticProcedures": [
+      "Direct binocular microscopic ear examination",
+      "Eardrum integrity check prior to any canal instrumentation",
+      "Post-removal audiometric screening if hearing symptoms persist"
+    ],
+    "treatments": [
+      "Precision clinical micro-suction under direct illumination",
+      "Gentle specialized cerumen loops and alligator forceps removal",
+      "Pre-visit or in-clinic cerumen softening drops for dense impactions",
+      "Preventive ear-canal skin care guidance"
+    ],
+    "specialistDoctorId": "doc-5",
+    "durationMinutes": 20,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-eardrum-treatment",
+    "slug": "eardrum-treatment",
+    "name": "Eardrum Treatment",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Evaluation and microsurgical repair (tympanoplasty) for perforated eardrums, retraction pockets, and middle ear trauma.",
+    "overview": "The tympanic membrane seals the middle ear and vibrates to transmit sound. Perforations from infections, pressure trauma, or foreign objects require careful monitoring or surgical grafting to restore barrier protection and hearing.",
+    "symptoms": [
+      "Sharp ear pain followed by sudden drainage or whistling sensation",
+      "Conductive hearing reduction on the affected side",
+      "Recurrent ear infections after water enters the ear",
+      "History of persistent eardrum opening following ear tube extrusion"
+    ],
+    "causes": [
+      "Acute middle ear infections causing pressure perforation",
+      "Direct trauma from cotton swabs or rapid barometric pressure shifts",
+      "Chronic Eustachian tube dysfunction creating eardrum retraction"
+    ],
+    "diagnosticProcedures": [
+      "High-magnification oto-microscopy to measure perforation margins",
+      "Tympanometry and pure-tone air/bone conduction audiometry",
+      "CT temporal bone evaluation for chronic middle ear disease"
+    ],
+    "treatments": [
+      "Watchful monitoring and strict dry-ear precautions for small acute tears",
+      "In-office paper-patch myringoplasty for selected fresh perforations",
+      "Microsurgical or endoscopic tympanoplasty using natural tissue grafts",
+      "Ongoing post-operative audiological follow-up"
+    ],
+    "specialistDoctorId": "doc-1",
+    "durationMinutes": 35,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-hearing-aid",
+    "slug": "hearing-aid-consultation",
+    "name": "Hearing Aid Consultation",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Medical clearance, acoustic lifestyle mapping, and real-ear verified fitting of discreet digital hearing devices.",
+    "overview": "Successful hearing amplification begins with an ENT medical check to rule out treatable ear conditions, followed by customized audiological selection matched to your ear anatomy, dexterity, and daily listening environments.",
+    "symptoms": [
+      "Struggling to hear soft voices, children, or phone conversations",
+      "Listening fatigue at the end of workdays or social gatherings",
+      "Existing hearing aids sounding tinny, uncomfortable, or whistling"
+    ],
+    "causes": [
+      "Bilateral or unilateral sensorineural hearing loss",
+      "Long-standing conductive hearing loss not suitable for surgery",
+      "Outdated or uncalibrated amplification devices"
+    ],
+    "diagnosticProcedures": [
+      "Medical ENT ear canal and eardrum clearance",
+      "Complete audiogram with Speech-in-Noise (QuickSIN) testing",
+      "Real-Ear Measurement (REM) probe-microphone verification"
+    ],
+    "treatments": [
+      "Trial and fitting of receiver-in-canal, behind-the-ear, or custom in-ear devices",
+      "Bluetooth smartphone connectivity and rechargeable battery setup",
+      "Acclimatization follow-ups and annual acoustic recalibration",
+      "Assistive listening accessories for lectures and television"
+    ],
+    "specialistDoctorId": "doc-5",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-cochlear-implant",
+    "slug": "cochlear-implant-consultation",
+    "name": "Cochlear Implant Consultation",
+    "category": "Ear",
+    "departmentId": "dept-ear",
+    "summary": "Multidisciplinary candidacy evaluation, surgical counseling, and auditory rehabilitation for severe-to-profound hearing loss.",
+    "overview": "When conventional hearing aids no longer provide clear speech understanding, cochlear implants bypass damaged inner-ear hair cells to stimulate the auditory nerve directly. Our implant center coordinates surgical and audiological care under one roof.",
+    "symptoms": [
+      "Limited speech clarity even with high-powered properly fitted hearing aids",
+      "Reliance on lip-reading or captions for routine conversations",
+      "Severe-to-profound hearing loss in one or both ears"
+    ],
+    "causes": [
+      "Progressive sensorineural hearing loss or congenital inner-ear loss",
+      "Sudden profound unilateral deafness or ototoxic inner-ear injury",
+      "Otosclerosis or autoimmune inner ear conditions"
+    ],
+    "diagnosticProcedures": [
+      "Aided speech recognition testing in quiet and background noise",
+      "High-resolution MRI and CT temporal bone imaging of the cochlea",
+      "Pre-surgical vestibular balance and vaccination review"
+    ],
+    "treatments": [
+      "Candidacy review for unilateral, bilateral, or single-sided deafness implants",
+      "Minimally invasive cochlear implant surgery preserving residual hearing",
+      "Processor activation, custom mapping, and auditory-verbal rehabilitation"
+    ],
+    "specialistDoctorId": "doc-1",
+    "durationMinutes": 60,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-sinusitis",
+    "slug": "sinusitis-treatment",
+    "name": "Sinusitis Treatment",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Image-guided diagnosis and medical or minimally invasive endoscopic relief for acute, recurrent, and chronic sinusitis.",
+    "overview": "Sinusitis occurs when inflamed nasal lining blocks the natural drainage pathways of the paranasal sinuses. Our rhinology clinic identifies whether symptoms stem from infection, structural narrowing, or allergies to deliver lasting relief.",
+    "symptoms": [
+      "Facial pressure or aching across cheeks, forehead, or between the eyes",
+      "Thick nasal congestion and post-nasal drip",
+      "Reduced or altered sense of smell and taste",
+      "Fatigue, dental ache, or headache worsening when bending forward"
+    ],
+    "causes": [
+      "Viral colds progressing to secondary bacterial sinus inflammation",
+      "Anatomical narrowing of sinus ostia or deviated septum",
+      "Allergic mucosal swelling or environmental irritants",
+      "Nasal polyps obstructing ventilation corridors"
+    ],
+    "diagnosticProcedures": [
+      "In-office fiberoptic or rigid diagnostic nasal endoscopy",
+      "Low-dose point-of-care Sinus CT imaging when chronic disease is suspected",
+      "Endoscopically guided sinus culture for targeted therapy"
+    ],
+    "treatments": [
+      "High-volume saline irrigation protocols and anti-inflammatory nasal therapies",
+      "Targeted medical management for acute bacterial exacerbations",
+      "In-office balloon sinuplasty for selected frontal or maxillary blockages",
+      "Functional Endoscopic Sinus Surgery (FESS) with 3D stereotactic navigation"
+    ],
+    "specialistDoctorId": "doc-2",
+    "durationMinutes": 35,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-nasal-allergy",
+    "slug": "nasal-allergy-treatment",
+    "name": "Nasal Allergy Treatment",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Targeted trigger identification, medical symptom control, and desensitization plans for seasonal and perennial allergic rhinitis.",
+    "overview": "Allergic rhinitis causes persistent nasal swelling, sneezing, and sleep disruption when the nasal lining reacts to airborne pollens, dust mites, mold spores, or pet dander.",
+    "symptoms": [
+      "Frequent sneezing fits and clear watery nasal discharge",
+      "Nasal itching, congestion, and itchy or watery eyes",
+      "Chronic post-nasal throat clearing and daytime fatigue"
+    ],
+    "causes": [
+      "Seasonal tree, grass, and weed pollen exposure",
+      "Year-round indoor allergens including dust mites and pet dander",
+      "Non-allergic vasomotor nasal hyperreactivity to temperature shifts"
+    ],
+    "diagnosticProcedures": [
+      "Diagnostic nasal endoscopy to examine turbinate swelling",
+      "Targeted allergen sensitivity profiling and clinical history review",
+      "Differentiation from structural nasal blockage or chronic sinusitis"
+    ],
+    "treatments": [
+      "Layered medical therapy with intranasal sprays and non-sedating antihistamines",
+      "Environmental allergen-reduction strategies for home and bedroom",
+      "Sublingual or subcutaneous immunotherapy coordination",
+      "Radiofrequency turbinate reduction for persistent medication-resistant congestion"
+    ],
+    "specialistDoctorId": "doc-2",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-deviated-septum",
+    "slug": "deviated-nasal-septum",
+    "name": "Deviated Nasal Septum",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Airway assessment and functional septoplasty to straighten internal nasal cartilage and restore balanced breathing.",
+    "overview": "The nasal septum divides the left and right nasal cavities. When significantly crooked or displaced—from development or past injury—it restricts airflow on one or both sides and worsens snoring or sinus drainage.",
+    "symptoms": [
+      "Persistent one-sided or alternating nasal blockage",
+      "Mouth breathing during sleep, dry mouth upon waking, or loud snoring",
+      "Recurrent sinus infections or crusting along the nasal wall",
+      "Reduced exercise tolerance due to limited nasal airflow"
+    ],
+    "causes": [
+      "Natural asymmetric cartilage growth during adolescence",
+      "Prior sports impact, fall, or childhood nasal trauma",
+      "Associated enlargement of the inferior nasal turbinates"
+    ],
+    "diagnosticProcedures": [
+      "Anterior rhinoscopy and Cottle nasal valve maneuver",
+      "High-definition diagnostic nasal endoscopy",
+      "Sinus CT scan when concurrent sinus disease is present"
+    ],
+    "treatments": [
+      "Initial medical trial with nasal sprays and external nasal dilators",
+      "Endoscopic or traditional septoplasty performed without external facial incisions",
+      "Combined inferior turbinate reduction to maximize nasal airway caliber"
+    ],
+    "specialistDoctorId": "doc-6",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-nasal-polyps",
+    "slug": "nasal-polyps",
+    "name": "Nasal Polyps",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Modern medical biologics, steroid delivery, and gentle micro-debrider polypectomy for soft inflammatory nasal growths.",
+    "overview": "Nasal polyps are benign, painless teardrops of chronically inflamed sinus mucosa that obstruct breathing and block odors from reaching the smell receptors.",
+    "symptoms": [
+      "Complete or near-complete loss of smell (anosmia) and muted taste",
+      "Bilateral stuffiness that does not respond well to decongestants",
+      "Persistent thick mucus drainage and heavy facial fullness",
+      "Snoring or worsening asthma control"
+    ],
+    "causes": [
+      "Type-2 eosinophilic sinus inflammation",
+      "Aspirin-Exacerbated Respiratory Disease (AERD) and adult-onset asthma",
+      "Chronic fungal or allergic sinus mucosal irritation"
+    ],
+    "diagnosticProcedures": [
+      "Direct endoscopic grading of polyp size and sinus involvement",
+      "Low-dose CT paranasal sinuses for pre-procedural mapping",
+      "Asthma and medication sensitivity screening"
+    ],
+    "treatments": [
+      "Targeted topical corticosteroid sprays and high-volume medicated rinses",
+      "Modern biologic antibody therapies for recurrent severe polyposis",
+      "Image-guided endoscopic sinus surgery and polyp removal with mucosal preservation"
+    ],
+    "specialistDoctorId": "doc-2",
+    "durationMinutes": 35,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-nosebleed",
+    "slug": "nosebleed-treatment",
+    "name": "Nosebleed Treatment",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Prompt cautery, nasal endoscopy, and mucosal hydration plans for recurrent anterior or posterior epistaxis.",
+    "overview": "Most nosebleeds originate from fragile blood vessels along the front nasal septum (Kiesselbach's plexus). Recurrent or heavy episodes require specialist localization to stop bleeding safely and prevent repeat events.",
+    "symptoms": [
+      "Frequent spontaneous bleeding from one or both nostrils",
+      "Blood-streaked mucus or sensation of blood dripping down the throat",
+      "Visible crusting or prominent surface vessels inside the nostril"
+    ],
+    "causes": [
+      "Dry indoor heating, low humidity, or nasal spray trauma",
+      "Fragile superficial septal vessels or septal spurs",
+      "Blood-thinning medications, elevated blood pressure, or allergy rubbing"
+    ],
+    "diagnosticProcedures": [
+      "Careful suctioning and anterior rhinoscopy under bright headlight",
+      "Diagnostic nasal endoscopy to inspect posterior nasal vessels",
+      "Blood pressure check and review of anticoagulant medications"
+    ],
+    "treatments": [
+      "Gentle topical chemical cautery (silver nitrate) or electrocautery of bleeding points",
+      "Dissolvable hemostatic nasal packing when acute bleeding persists",
+      "Barrier ointment and humidification regimens to heal fragile mucosa"
+    ],
+    "specialistDoctorId": "doc-2",
+    "durationMinutes": 25,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-nasal-obstruction",
+    "slug": "nasal-obstruction",
+    "name": "Nasal Obstruction",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Multi-factor evaluation of turbinate hypertrophy, nasal valve collapse, adenoid enlargement, and structural blockage.",
+    "overview": "Chronic nasal blockage impairs sleep quality, exercise capacity, and comfort. Because obstruction often involves both mucosal swelling and structural cartilage support, a systematic ENT exam pinpoints every contributing site.",
+    "symptoms": [
+      "Chronic difficulty inhaling comfortably through the nose",
+      "Nostril sidewalls pulling inward during brisk inhalation",
+      "Worsening blockage when lying on one side at night"
+    ],
+    "causes": [
+      "Inferior turbinate hypertrophy from allergies or irritants",
+      "Internal or external nasal valve weakness",
+      "Septal deviation, polyps, or enlarged pediatric adenoids"
+    ],
+    "diagnosticProcedures": [
+      "Dynamic inspiration exam and modified Cottle test",
+      "Diagnostic nasal endoscopy before and after topical decongestion",
+      "Acoustic rhinometry or CT assessment when indicated"
+    ],
+    "treatments": [
+      "Medical mucosal reduction and saline hygiene",
+      "In-office radiofrequency turbinate reduction or absorbable nasal valve implants",
+      "Combined septoplasty and functional nasal valve stabilization"
+    ],
+    "specialistDoctorId": "doc-6",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-rhinoplasty",
+    "slug": "rhinoplasty-consultation",
+    "name": "Rhinoplasty Consultation",
+    "category": "Nose",
+    "departmentId": "dept-nose",
+    "summary": "Functional and structural nasal reconstruction consultation focused on preserving airflow and natural facial harmony.",
+    "overview": "Functional rhinoplasty addresses external nasal deformities, crooked nasal bones, or pinched nasal valves that compromise breathing—often following prior nasal fractures or congenital asymmetry.",
+    "symptoms": [
+      "Crooked external nasal bridge or pinched tip affecting breathing",
+      "Nasal collapse after prior trauma or previous nasal surgery",
+      "Desire to pair breathing restoration with balanced structural alignment"
+    ],
+    "causes": [
+      "Unrepaired nasal bone fractures or sports injuries",
+      "Weakened upper or lower lateral nasal cartilages",
+      "Developmental septal and external nasal asymmetry"
+    ],
+    "diagnosticProcedures": [
+      "Comprehensive internal endoscopic airway inspection",
+      "External nasal structural and cartilage support assessment",
+      "Standardized clinical photography and surgical planning discussion"
+    ],
+    "treatments": [
+      "Spreader grafts and lateral crural support to widen internal nasal valves",
+      "Septorhinoplasty combining internal septal straightening with external alignment",
+      "Post-operative splinting and structured airway recovery follow-up"
+    ],
+    "specialistDoctorId": "doc-6",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-tonsillitis",
+    "slug": "tonsillitis-treatment",
+    "name": "Tonsillitis Treatment",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "Clinical assessment and individualized care for acute, recurrent, or obstructive tonsil enlargement in adults and children.",
+    "overview": "The palatine tonsils help defend the upper airway early in life, but frequent infections, tonsil stones, or marked enlargement can disrupt swallowing, sleep, and school or work attendance.",
+    "symptoms": [
+      "Severe sore throat, painful swallowing, and swollen neck lymph nodes",
+      "Red or white-coated enlarged tonsils and fever",
+      "Mouth breathing, restless sleep, or persistent foul breath from tonsil crypt debris"
+    ],
+    "causes": [
+      "Viral upper respiratory pathogens or Group A Streptococcus bacteria",
+      "Chronic tonsillar crypt inflammation and calcified tonsilloliths",
+      "Idiopathic tonsillar and adenoid hypertrophy in children"
+    ],
+    "diagnosticProcedures": [
+      "Throat exam, rapid antigen testing, and throat swab culture",
+      "Pediatric airway and sleep history screening",
+      "Flexible nasopharyngoscopy when adenoid enlargement is also suspected"
+    ],
+    "treatments": [
+      "Targeted antibiotic therapy for confirmed bacterial tonsillitis",
+      "Supportive hydration, pain control, and soothing saline gargle plans",
+      "Evidence-based tonsillectomy or intracapsular tonsillotomy counseling when criteria are met"
+    ],
+    "specialistDoctorId": "doc-4",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-voice-disorders",
+    "slug": "voice-disorders",
+    "name": "Voice Disorders",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "High-definition videostroboscopy and specialized voice care for hoarseness, vocal nodules, polyps, and vocal cord paralysis.",
+    "overview": "Persistent hoarseness or vocal fatigue affects singers, educators, and everyday communicators alike. Our Laryngology suite visualizes vocal fold vibration in slow motion to guide accurate therapy.",
+    "symptoms": [
+      "Hoarseness, raspiness, or breathy voice lasting over two weeks",
+      "Voice cracking, pitch breaks, or reduced vocal projection",
+      "Throat tightness or neck strain after short speaking periods"
+    ],
+    "causes": [
+      "Vocal fold nodules, polyps, or cysts from voice overuse",
+      "Laryngopharyngeal reflux (silent reflux) irritating the larynx",
+      "Vocal fold paresis following viral illness or neck surgery"
+    ],
+    "diagnosticProcedures": [
+      "High-definition digital videostroboscopy of vocal fold vibration",
+      "Acoustic and aerodynamic voice analysis",
+      "Perceptual voice grading with a specialized speech-language pathologist"
+    ],
+    "treatments": [
+      "Structured behavioral voice therapy and vocal hygiene coaching",
+      "Reflux management and medical reduction of laryngeal swelling",
+      "In-office vocal fold procedures or precision phonomicrosurgery when needed"
+    ],
+    "specialistDoctorId": "doc-3",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-swallowing-disorders",
+    "slug": "swallowing-disorders",
+    "name": "Swallowing Disorders",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "FEES endoscopic swallowing evaluations and coordinated rehabilitation for dysphagia and throat sticking sensations.",
+    "overview": "Swallowing coordinates over thirty muscles in fractions of a second. Difficulty initiating a swallow, coughing with liquids, or food sticking in the throat requires precise anatomical and functional assessment.",
+    "symptoms": [
+      "Coughing, choking, or wet voice quality during or after meals",
+      "Sensation of pills or solid food sticking in the throat",
+      "Unintentional weight loss or avoiding certain food textures"
+    ],
+    "causes": [
+      "Cricopharyngeal muscle tightness or Zenker's diverticulum",
+      "Neurological changes affecting pharyngeal coordination",
+      "Reflux-related throat inflammation or prior head-and-neck treatment"
+    ],
+    "diagnosticProcedures": [
+      "Fiberoptic Endoscopic Evaluation of Swallowing (FEES) with food/liquid trials",
+      "Transnasal esophagoscopy screening",
+      "Collaboration with radiology for modified barium swallow studies"
+    ],
+    "treatments": [
+      "Targeted swallowing muscle strengthening exercises and posture techniques",
+      "Diet texture modifications and reflux protection",
+      "Endoscopic cricopharyngeal dilation or targeted surgical care when indicated"
+    ],
+    "specialistDoctorId": "doc-3",
+    "durationMinutes": 45,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-throat-infections",
+    "slug": "throat-infections",
+    "name": "Throat Infections",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "Prompt clinical testing and safe care for acute pharyngitis, laryngitis, and complications such as peritonsillar abscess.",
+    "overview": "While many sore throats stem from self-limiting viral illnesses, severe asymmetric throat pain, muffled voice, or persistent fever requires prompt ENT inspection to ensure the airway remains clear.",
+    "symptoms": [
+      "Painful swallowing, scratchy throat, or loss of voice",
+      "Tender swollen glands along the jawline and neck",
+      "Severe one-sided throat pain or difficulty opening the mouth fully"
+    ],
+    "causes": [
+      "Viral pharyngitis or acute viral laryngitis",
+      "Streptococcal bacterial throat infection",
+      "Deep throat space inflammation requiring urgent ENT evaluation"
+    ],
+    "diagnosticProcedures": [
+      "Focused oropharyngeal and neck lymph node exam",
+      "Rapid strep testing and laboratory throat culture",
+      "Flexible laryngoscopy for persistent voice loss or severe discomfort"
+    ],
+    "treatments": [
+      "Evidence-based antimicrobial care when bacterial infection is confirmed",
+      "Hydration, voice rest, and anti-inflammatory symptom support",
+      "Immediate drainage procedures if a peritonsillar abscess is detected"
+    ],
+    "specialistDoctorId": "doc-3",
+    "durationMinutes": 25,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-sleep-apnea",
+    "slug": "sleep-apnea-evaluation",
+    "name": "Sleep Apnea Evaluation",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "Upper airway anatomical mapping, sleep study coordination, and personalized CPAP alternatives for obstructive sleep apnea.",
+    "overview": "Obstructive sleep apnea (OSA) occurs when relaxed throat tissues repeatedly narrow the airway during sleep. Our ENT sleep clinic evaluates both nasal and pharyngeal contributors to tailor sustainable long-term therapy.",
+    "symptoms": [
+      "Loud habitual snoring punctuated by witnessed breathing pauses",
+      "Waking up gasping, morning headaches, or unrefreshing sleep",
+      "Excessive daytime sleepiness or difficulty concentrating"
+    ],
+    "causes": [
+      "Palate, tongue-base, or lateral throat wall collapse during sleep",
+      "Enlarged tonsils or chronic nasal obstruction forcing mouth breathing",
+      "Jaw anatomy or weight-related airway narrowing"
+    ],
+    "diagnosticProcedures": [
+      "Comprehensive awake nasal and pharyngeal endoscopy",
+      "Home Sleep Apnea Testing (HSAT) or overnight polysomnography review",
+      "Drug-Induced Sleep Endoscopy (DISE) for individualized airway mapping"
+    ],
+    "treatments": [
+      "Nasal airway optimization to improve CPAP comfort and adherence",
+      "Custom mandibular advancement oral appliances",
+      "Targeted palate, tonsil, or hypoglossal nerve stimulation counseling for CPAP-intolerant patients"
+    ],
+    "specialistDoctorId": "doc-6",
+    "durationMinutes": 40,
+    "published": true,
+    "featured": true
+  },
+  {
+    "id": "srv-snoring-treatment",
+    "slug": "snoring-treatment",
+    "name": "Snoring Treatment",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "Targeted airway evaluation to quiet disruptive palatal vibration and rule out underlying sleep-disordered breathing.",
+    "overview": "Snoring results from turbulent airflow vibrating soft tissues in the nose, soft palate, and throat. Before selecting any snoring therapy, an ENT evaluation ensures silent sleep apnea is not overlooked.",
+    "symptoms": [
+      "Disruptive nightly snoring reported by a partner",
+      "Dry mouth or mild morning sore throat",
+      "Worsening snoring with nasal congestion or sleeping on your back"
+    ],
+    "causes": [
+      "Soft palate and uvula tissue vibration",
+      "Nasal congestion from allergies, turbinates, or septal deviation",
+      "Supine sleep posture and evening airway muscle relaxation"
+    ],
+    "diagnosticProcedures": [
+      "Nasal and soft-palate airway examination",
+      "Screening sleep study when daytime fatigue or pauses are reported",
+      "Evaluation of nasal resistance during quiet breathing"
+    ],
+    "treatments": [
+      "Positional sleep strategies and nasal anti-inflammatory care",
+      "Custom dental sleep mouthpieces",
+      "Minimally invasive palatal stiffening or nasal airflow procedures"
+    ],
+    "specialistDoctorId": "doc-6",
+    "durationMinutes": 30,
+    "published": true,
+    "featured": false
+  },
+  {
+    "id": "srv-laryngology",
+    "slug": "laryngology-consultation",
+    "name": "Laryngology Consultation",
+    "category": "Throat",
+    "departmentId": "dept-throat",
+    "summary": "Subspecialty consultation for chronic cough, vocal cord lesions, airway narrowing (stenosis), and throat lump sensation.",
+    "overview": "Our Laryngology Consultation provides high-resolution diagnostic imaging of the voice box and upper windpipe for complex throat, chronic cough, and breathing complaints.",
+    "symptoms": [
+      "Chronic unexplained cough or frequent throat clearing",
+      "Noisy breathing (stridor) or shortness of breath on exertion",
+      "Persistent lump-in-throat sensation (globus) or neck discomfort"
+    ],
+    "causes": [
+      "Subglottic or tracheal airway narrowing",
+      "Irritable larynx syndrome / neurogenic chronic cough",
+      "Benign or suspicious vocal fold lesions requiring biopsy"
+    ],
+    "diagnosticProcedures": [
+      "Distal-chip flexible laryngoscopy and videostroboscopy",
+      "In-office tracheoscopy under local topical anesthesia",
+      "Pulmonary flow-volume loop coordination"
+    ],
+    "treatments": [
+      "Behavioral cough-suppression therapy and targeted neuromodulators",
+      "In-office laser or biopsy procedures under topical anesthesia",
+      "Endoscopic airway dilation and reconstructive laryngeal care"
+    ],
+    "specialistDoctorId": "doc-3",
+    "durationMinutes": 40,
+    "published": true,
+    "featured": false
+  }
+]

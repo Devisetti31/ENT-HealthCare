@@ -1,0 +1,47 @@
+[
+  {
+    "id": "TEST-1",
+    "patientName": "Srinivas Rao",
+    "treatment": "Audiology & Hearing Support",
+    "rating": 5,
+    "quote": "Before visiting Aurelia ENT in Banjara Hills, I struggled to follow conversations in busy family gatherings. Dr. Arvind Reddy performed a comprehensive hearing test and calibrated an unobtrusive hearing aid plan that restored clarity within two weeks.",
+    "date": "2026-11-18",
+    "approved": true
+  },
+  {
+    "id": "TEST-2",
+    "patientName": "Farha Begum",
+    "treatment": "Endoscopic Sinus Care",
+    "rating": 5,
+    "quote": "Years of chronic nasal congestion and sinus headaches during Hyderabad's seasonal changes left me exhausted. After Dr. Ananya Deshmukh's endoscopic sinus care and targeted allergy plan, I breathe effortlessly and sleep through the night.",
+    "date": "2026-12-02",
+    "approved": true
+  },
+  {
+    "id": "TEST-3",
+    "patientName": "Raghavendra Prasad",
+    "treatment": "Laryngology & Voice Care",
+    "rating": 5,
+    "quote": "As a university lecturer in Hyderabad, persistent hoarseness threatened my semester. Dr. Vikramaditya Kulkarni's videostroboscopy pinpointed vocal fold strain early, and structured voice rehabilitation returned my speaking stamina.",
+    "date": "2026-11-11",
+    "approved": true
+  },
+  {
+    "id": "TEST-4",
+    "patientName": "Swathi Nallamothu",
+    "treatment": "Pediatric Ear Care",
+    "rating": 5,
+    "quote": "My son used to dread clinic visits because of recurring ear infections. Dr. Meenakshi Iyer made him feel calm from the first minute, and her preventive care plan cut his ear episodes completely.",
+    "date": "2026-12-08",
+    "approved": true
+  },
+  {
+    "id": "TEST-5",
+    "patientName": "Harish Chander",
+    "treatment": "Sleep Apnea Evaluation",
+    "rating": 4,
+    "quote": "Clear airway imaging and practical CPAP and nasal options at the Banjara Hills center without any rushed recommendations. Pending review example for admin moderation.",
+    "date": "2026-12-20",
+    "approved": false
+  }
+]

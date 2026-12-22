@@ -1,0 +1,53 @@
+[
+  {
+    "id": "RX-2026-310",
+    "appointmentId": "APT-2026-8411",
+    "patientId": "PAT-1001",
+    "patientName": "Kavya Sharma",
+    "doctorId": "doc-1",
+    "doctorName": "Dr. Arvind Reddy",
+    "doctorQualification": "MS (ENT), Fellowship in Otology & Cochlear Implants",
+    "date": "2026-11-12",
+    "clinicalSummary": "Sample Demo Record: Mild Eustachian tube dysfunction and seasonal mucosal congestion.",
+    "medications": [
+      {
+        "name": "Sample Nasal Corticosteroid Spray",
+        "dosage": "50 mcg / spray",
+        "frequency": "2 sprays each nostril once daily",
+        "duration": "14 days",
+        "instructions": "Aim nozzle slightly outward away from nasal septum after saline rinse."
+      },
+      {
+        "name": "Sample Isotonic Saline Nasal Rinse",
+        "dosage": "240 mL bottle",
+        "frequency": "Twice daily",
+        "duration": "14 days",
+        "instructions": "Use distilled or previously boiled and cooled water only."
+      }
+    ],
+    "followUpDate": "2026-12-23",
+    "isSampleDemo": true
+  },
+  {
+    "id": "RX-2026-314",
+    "appointmentId": "APT-2026-8414",
+    "patientId": "PAT-1004",
+    "patientName": "Ayaan Siddiqui",
+    "doctorId": "doc-4",
+    "doctorName": "Dr. Meenakshi Iyer",
+    "doctorQualification": "MS (ENT), Fellowship in Pediatric Otolaryngology",
+    "date": "2026-12-22",
+    "clinicalSummary": "Sample Demo Record: Resolving middle ear effusion following pediatric viral upper respiratory episode.",
+    "medications": [
+      {
+        "name": "Sample Pediatric Saline Mist",
+        "dosage": "1-2 sprays per nostril",
+        "frequency": "Before bedtime and as needed",
+        "duration": "10 days",
+        "instructions": "Keep head upright during application; monitor ear comfort."
+      }
+    ],
+    "followUpDate": "2027-01-15",
+    "isSampleDemo": true
+  }
+]

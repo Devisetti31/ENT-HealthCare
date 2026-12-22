@@ -1,0 +1,65 @@
+[
+  {
+    "id": "INV-2026-501",
+    "appointmentId": "APT-2026-8411",
+    "patientId": "PAT-1001",
+    "patientName": "Kavya Sharma",
+    "doctorName": "Dr. Arvind Reddy",
+    "date": "2026-11-12",
+    "dueDate": "2026-11-26",
+    "items": [
+      { "description": "Specialist Otology Consultation", "amount": 1400 },
+      { "description": "Pure-Tone Audiometry Screening", "amount": 600 }
+    ],
+    "totalAmount": 2000,
+    "status": "Paid",
+    "paymentMethod": "Simulated Card",
+    "paidAt": "2026-11-12"
+  },
+  {
+    "id": "INV-2026-502",
+    "appointmentId": "APT-2026-8410",
+    "patientId": "PAT-1001",
+    "patientName": "Kavya Sharma",
+    "doctorName": "Dr. Ananya Deshmukh",
+    "date": "2026-12-19",
+    "dueDate": "2026-12-30",
+    "items": [
+      { "description": "Rhinology & Sinus Consultation", "amount": 1200 },
+      { "description": "Diagnostic Nasal Endoscopy Prep", "amount": 400 }
+    ],
+    "totalAmount": 1600,
+    "status": "Pending"
+  },
+  {
+    "id": "INV-2026-503",
+    "appointmentId": "APT-2026-8414",
+    "patientId": "PAT-1004",
+    "patientName": "Ayaan Siddiqui",
+    "doctorName": "Dr. Meenakshi Iyer",
+    "date": "2026-12-22",
+    "dueDate": "2027-01-05",
+    "items": [
+      { "description": "Pediatric ENT Follow-Up Visit", "amount": 1000 }
+    ],
+    "totalAmount": 1000,
+    "status": "Paid",
+    "paymentMethod": "Cash Desk",
+    "paidAt": "2026-12-22"
+  },
+  {
+    "id": "INV-2026-504",
+    "appointmentId": "APT-2026-8412",
+    "patientId": "PAT-1002",
+    "patientName": "Rameshwar Naidu",
+    "doctorName": "Dr. Arvind Reddy",
+    "date": "2026-12-22",
+    "dueDate": "2027-01-05",
+    "items": [
+      { "description": "Otology & Tinnitus Evaluation", "amount": 1400 },
+      { "description": "Tympanometry Assessment", "amount": 500 }
+    ],
+    "totalAmount": 1900,
+    "status": "Pending"
+  }
+]
