@@ -66,7 +66,7 @@ const PatientAppointments = () => {
         </Link>
       </div>
 
-      <div className="glass-card-strong flex items-center gap-1 p-1 rounded-xl w-fit">
+      <div className="glass-card-strong flex flex-wrap items-center gap-1 p-1 rounded-xl w-fit max-w-full">
         {["upcoming", "completed", "cancelled"].map((key) => <button
     key={key}
     type="button"
@@ -106,7 +106,7 @@ const PatientAppointments = () => {
                 <button
     type="button"
     onClick={() => setPrintApt(apt)}
-    text-sm
+    className="glass-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#292344] min-h-[38px]"
   >
                   <Printer className="h-3.5 w-3.5 text-[#6956A5]" />
                   <span>Receipt</span>
@@ -120,7 +120,7 @@ const PatientAppointments = () => {
       setNewSlot("");
       setError("");
     }}
-    text-sm
+    className="glass-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#292344] min-h-[38px]"
   >
                       Reschedule
                     </button>
@@ -143,7 +143,7 @@ const PatientAppointments = () => {
         </div>}
 
       {rescheduleTarget && <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/35 backdrop-blur-sm p-4">
-          <div className="glass-modal rounded-2xl max-w-md w-full p-6 space-y-4">
+          <div className="glass-modal rounded-2xl max-w-md w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6 space-y-4">
             <h3 className="font-display text-lg font-bold text-[#292344]">
               Reschedule {rescheduleTarget.id}
             </h3>
@@ -162,7 +162,7 @@ const PatientAppointments = () => {
             </div>
             <div>
               <label className="block text-[13px] leading-[1.4] font-medium text-[#292344] mb-1.5">Available Slots</label>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {(doctors.find((d) => d.id === rescheduleTarget.doctorId)?.timeSlots || []).map((slot) => {
     const taken = isSlotOccupied(rescheduleTarget.doctorId, newDate, slot, rescheduleTarget.id);
     return <button

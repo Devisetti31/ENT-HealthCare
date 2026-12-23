@@ -177,25 +177,40 @@ const BookingPage = () => {
       {
     /* 8-Step Glass Stepper */
   }
-      <div className="glass-card-strong p-4 overflow-x-auto">
-        <div className="flex items-center justify-between min-w-[680px] gap-2">
-          {STEPS.map((label, idx) => {
+      <div className="glass-card-strong p-4">
+        <div className="md:hidden flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="h-7 w-7 rounded-full flex items-center justify-center text-xs font-mono font-semibold shrink-0 bg-[#6956A5] text-white">
+              {step}
+            </span>
+            <span className="text-sm font-semibold text-[#292344] truncate">
+              {STEPS[step - 1]}
+            </span>
+          </div>
+          <span className="text-xs font-mono text-[#77718A] shrink-0">
+            {step} / {STEPS.length}
+          </span>
+        </div>
+        <div className="hidden md:block overflow-x-auto">
+          <div className="flex items-center justify-between min-w-[680px] gap-2">
+            {STEPS.map((label, idx) => {
     const num = idx + 1;
     const active = step === num;
     const done = step > num;
     return <div key={label} className="flex items-center gap-2 flex-1">
-                <span
+                  <span
       className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-mono font-semibold shrink-0 transition-colors ${active ? "bg-[#6956A5] text-white shadow-xs" : done ? "bg-[#EDE9FE] text-[#6956A5]" : "bg-white/75 border border-[#E8E3F2] text-[#9892A6]"}`}
     >
-                  {num}
-                </span>
-                <span
+                    {num}
+                  </span>
+                  <span
       className={`text-xs font-medium whitespace-nowrap ${active ? "text-[#292344] font-semibold" : done ? "text-[#6956A5]" : "text-[#77718A]"}`}
     >
-                  {label}
-                </span>
-              </div>;
+                    {label}
+                  </span>
+                </div>;
   })}
+          </div>
         </div>
       </div>
 
@@ -255,7 +270,7 @@ const BookingPage = () => {
       src={doc.avatar}
       alt={doc.name}
       fallbackTitle={doc.name}
-      className="h-16 w-16 rounded-xl object-cover shrink-0 border border-white/90"
+      className="h-16 w-16 rounded-xl object-cover object-top shrink-0 border border-white/90"
     />
                     <div className="min-w-0">
                       <p className="font-sans text-base font-bold text-[#292344]">{doc.name}</p>
@@ -320,7 +335,7 @@ const BookingPage = () => {
               Open slots for <strong className="text-[#292344]">{selectedDoctor.name}</strong> on{" "}
               <strong className="text-[#292344]">{formatDate(date)}</strong>:
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-4 gap-3">
               {selectedDoctor.timeSlots.map((slot) => {
     const occupied = isSlotOccupied(selectedDoctor.id, date, slot);
     const selected = timeSlot === slot;
@@ -442,29 +457,29 @@ const BookingPage = () => {
             <h2 className="font-display text-xl font-bold text-[#292344]">
               Step 7: Review Appointment Summary
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#EDE9FE]/60 border border-white/90 rounded-2xl p-6 text-sm">
-              <div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#EDE9FE]/60 border border-white/90 rounded-2xl p-4 sm:p-6 text-sm">
+              <div className="min-w-0">
                 <p className="text-xs text-[#77718A]">Department</p>
-                <p className="font-semibold text-[#292344]">{selectedDepartment.name}</p>
+                <p className="font-semibold text-[#292344] break-words">{selectedDepartment.name}</p>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-[#77718A]">ENT Specialist</p>
-                <p className="font-semibold text-[#292344]">{selectedDoctor.name}</p>
+                <p className="font-semibold text-[#292344] break-words">{selectedDoctor.name}</p>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-[#77718A]">Date &amp; Time</p>
                 <p className="font-semibold text-[#292344] tabular-nums">
                   {formatDate(date)} · {timeSlot}
                 </p>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-[#77718A]">Consultation Type</p>
                 <p className="font-semibold text-[#292344]">{consultationType}</p>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-[#77718A]">Patient</p>
-                <p className="font-semibold text-[#292344]">{patientName}</p>
-                <p className="text-xs text-[#77718A]">{patientPhone} · {patientEmail}</p>
+                <p className="font-semibold text-[#292344] break-words">{patientName}</p>
+                <p className="text-xs text-[#77718A] break-all">{patientPhone} · {patientEmail}</p>
               </div>
               <div>
                 <p className="text-xs text-[#77718A]">Estimated Consultation Fee</p>
@@ -491,16 +506,16 @@ const BookingPage = () => {
                 Your slot with {confirmedAppointment.doctorName} on {formatDate(confirmedAppointment.date)} at {confirmedAppointment.timeSlot} is now reserved.
               </p>
             </div>
-            <div className="bg-white/75 border border-white/90 rounded-2xl p-5 text-left text-sm space-y-2.5">
-              <div className="flex justify-between">
+            <div className="bg-white/75 border border-white/90 rounded-2xl p-4 sm:p-5 text-left text-sm space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-[#77718A]">Status</span>
                 <StatusBadge status={confirmedAppointment.status} />
               </div>
-              <div className="flex justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-[#77718A]">Visit Type</span>
                 <span className="font-medium text-[#292344]">{confirmedAppointment.consultationType}</span>
               </div>
-              <div className="flex justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-[#77718A]">Fee (Simulated Billing)</span>
                 <span className="font-mono font-semibold text-[#292344] tabular-nums">
                   {formatCurrency(confirmedAppointment.fee)}
@@ -538,7 +553,7 @@ const BookingPage = () => {
         {
     /* Navigation Controls */
   }
-        {step < 8 && <div className="flex items-center justify-between pt-6 mt-8 border-t border-[#E8E3F2]/80">
+        {step < 8 && <div className="flex flex-wrap items-center justify-between gap-3 pt-6 mt-8 border-t border-[#E8E3F2]/80">
             <button
     type="button"
     disabled={step === 1}
@@ -546,7 +561,7 @@ const BookingPage = () => {
       setFormError("");
       setStep((s) => Math.max(1, s - 1));
     }}
-    font-semibold
+    className="glass-btn inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-sm font-semibold text-[#292344] disabled:opacity-40 disabled:cursor-not-allowed min-h-[44px]"
   >
               <ArrowLeft className="h-4 w-4" />
               <span>Back</span>
@@ -667,7 +682,7 @@ const BookingPage = () => {
     /* Reschedule Glass Modal */
   }
       {rescheduleTarget && <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/35 backdrop-blur-sm p-4">
-          <div className="glass-modal max-w-md w-full p-6 space-y-4">
+          <div className="glass-modal max-w-md w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6 space-y-4">
             <h3 className="font-display text-lg font-bold text-[#292344]">
               Reschedule {rescheduleTarget.id}
             </h3>
@@ -689,7 +704,7 @@ const BookingPage = () => {
             </div>
             <div>
               <label className="block text-[13px] leading-[1.4] font-medium text-[#292344] mb-1.5">Available Time Slot</label>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {(doctors.find((d) => d.id === rescheduleTarget.doctorId)?.timeSlots || []).map((slot) => {
     const taken = isSlotOccupied(rescheduleTarget.doctorId, rescheduleDate, slot, rescheduleTarget.id);
     return <button
@@ -697,7 +712,7 @@ const BookingPage = () => {
       type="button"
       disabled={taken}
       onClick={() => setRescheduleSlot(slot)}
-      className={`py-2 px-2 rounded-xl border text-xs font-mono tabular-nums transition-colors ${taken ? "bg-[#F3F0FA]/50 text-[#9892A6] cursor-not-allowed line-through border-[#E8E3F2]" : rescheduleSlot === slot ? "bg-[#6956A5] border-[#6956A5] text-white" : "bg-white/80 border-[#E8E3F2] text-[#292344] hover:border-[#6956A5]"}`}
+      className={`py-2.5 px-2 rounded-xl border text-xs font-mono tabular-nums transition-colors ${taken ? "bg-[#F3F0FA]/50 text-[#9892A6] cursor-not-allowed line-through border-[#E8E3F2]" : rescheduleSlot === slot ? "bg-[#6956A5] border-[#6956A5] text-white" : "bg-white/80 border-[#E8E3F2] text-[#292344] hover:border-[#6956A5]"}`}
     >
                       {slot}
                     </button>;
@@ -705,11 +720,11 @@ const BookingPage = () => {
               </div>
             </div>
             {rescheduleError && <p className="text-xs text-[#C94C5C]">{rescheduleError}</p>}
-            <div className="flex justify-end gap-2 pt-2">
+            <div className="flex flex-wrap justify-end gap-2 pt-2">
               <button
     type="button"
     onClick={() => setRescheduleTarget(null)}
-    font-semibold
+    className="glass-btn px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[42px]"
   >
                 Close
               </button>

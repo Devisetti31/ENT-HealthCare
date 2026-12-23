@@ -122,12 +122,12 @@ const DoctorsPage = () => {
       className="group glass-card glass-card-interactive p-5 sm:p-6 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between"
     >
                 <div className="flex flex-col sm:flex-row items-start gap-5 flex-1">
-                  <div className="h-28 w-28 rounded-2xl overflow-hidden shrink-0 border border-white/90 shadow-xs">
+                  <div className="h-24 w-24 sm:h-28 sm:w-28 rounded-2xl overflow-hidden shrink-0 border border-white/90 shadow-xs">
                     <SafeImage
       src={doc.avatar}
       alt={doc.name}
       fallbackTitle={doc.name}
-      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+      className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
     />
                   </div>
                   <div className="space-y-1.5">
@@ -153,16 +153,16 @@ const DoctorsPage = () => {
                   </div>
                 </div>
 
-                <div className="flex sm:flex-row md:flex-col items-stretch gap-2.5 w-full md:w-44 shrink-0">
+                <div className="flex flex-col sm:flex-row md:flex-col items-stretch gap-2.5 w-full md:w-44 shrink-0">
                   <Link
       to={`/doctors/${doc.id}`}
-      className="glass-btn text-center px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap"
+      className="glass-btn text-center px-4 py-2.5 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap min-h-[42px] flex items-center justify-center"
     >
                     View Doctor Profile
                   </Link>
                   {doc.active && <Link
       to={`/book-appointment?doctor=${doc.id}&department=${doc.departmentId}`}
-      className="glass-pill-primary inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap"
+      className="glass-pill-primary inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap min-h-[42px]"
     >
                       <Calendar className="h-4 w-4" />
                       <span>Book Visit</span>

@@ -50,7 +50,7 @@ const DoctorSchedule = () => {
       </div>
 
       <div className="glass-card-strong rounded-2xl p-6 space-y-6">
-        <div className="flex items-center justify-between pb-4 border-b border-[#E8E3F2]/80">
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#E8E3F2]/80">
           <div>
             <h2 className="font-display text-base font-bold text-[#292344]">Accepting Bookings</h2>
             <p className="text-xs text-[#77718A]">Toggle whether patients can currently book new slots with you.</p>
@@ -109,18 +109,18 @@ const DoctorSchedule = () => {
                 </button>
               </span>)}
           </div>
-          <div className="flex gap-2 max-w-xs">
+          <div className="flex flex-col sm:flex-row gap-2 max-w-sm">
             <input
     type="text"
     value={newSlot}
     onChange={(e) => setNewSlot(e.target.value)}
     placeholder="e.g., 04:00 PM"
-    className="flex-1 px-3 py-2 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
+    className="flex-1 min-w-0 px-3 py-2 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
   />
             <button
     type="button"
     onClick={handleAddSlot}
-    text-sm
+    className="glass-btn inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap shrink-0 min-h-[40px]"
   >
               <Plus className="h-3.5 w-3.5 text-[#6956A5]" />
               <span>Add Slot</span>
@@ -145,17 +145,17 @@ const DoctorSchedule = () => {
                 </button>
               </span>)}
           </div>
-          <div className="flex gap-2 max-w-xs">
+          <div className="flex flex-col sm:flex-row gap-2 max-w-sm">
             <input
     type="date"
     value={newBlockedDate}
     onChange={(e) => setNewBlockedDate(e.target.value)}
-    className="flex-1 px-3 py-2 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
+    className="flex-1 min-w-0 px-3 py-2 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
   />
             <button
     type="button"
     onClick={handleAddBlockedDate}
-    text-sm
+    className="glass-btn inline-flex items-center justify-center px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap shrink-0 min-h-[40px]"
   >
               Block Date
             </button>

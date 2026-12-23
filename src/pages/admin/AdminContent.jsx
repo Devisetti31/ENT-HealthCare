@@ -130,7 +130,7 @@ const AdminContent = () => {
         <div className="divide-y divide-[#E8E3F2]/80">
           {testimonials.map((t) => <div key={t.id} className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="font-semibold text-sm text-[#292344]">{t.patientName}</span>
                   <StatusBadge status={t.approved ? "Approved" : "Pending"} />
                 </div>
@@ -197,8 +197,8 @@ const AdminContent = () => {
           </button>
         </form>
         <div className="divide-y divide-[#E8E3F2]/80">
-          {faqs.map((f) => <div key={f.id} className="py-3 flex items-center justify-between gap-4 text-sm">
-              <div>
+          {faqs.map((f) => <div key={f.id} className="py-3 flex flex-wrap items-start sm:items-center justify-between gap-3 text-sm">
+              <div className="min-w-0 flex-1">
                 <p className="font-semibold text-[#292344]">{f.question}</p>
                 <p className="text-xs text-[#77718A] mt-0.5">{f.category}</p>
               </div>

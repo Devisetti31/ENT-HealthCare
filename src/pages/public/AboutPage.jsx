@@ -175,7 +175,7 @@ const AboutPage = () => {
     src={doc.avatar}
     alt={doc.name}
     fallbackTitle={doc.name}
-    className="h-16 w-16 rounded-xl object-cover shrink-0 border border-white/90"
+    className="h-16 w-16 rounded-xl object-cover object-top shrink-0 border border-white/90"
   />
               <div className="min-w-0">
                 <h3 className="font-sans text-base font-semibold text-[#292344] group-hover:text-[#6956A5] truncate transition-colors">{doc.name}</h3>
@@ -193,7 +193,7 @@ const AboutPage = () => {
         <div className="lg:col-span-7 space-y-4">
           <h2 className="font-display text-2xl font-bold text-[#292344]">Patient Feedback</h2>
           {testimonials.filter((t) => t.approved).map((t) => <div key={t.id} className="glass-card p-5">
-                <div className="flex items-center justify-between gap-2 mb-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span className="font-semibold text-sm text-[#292344]">{t.patientName}</span>
                   <span className="text-xs text-[#77718A]">{t.treatment} · {t.date}</span>
                 </div>
@@ -243,7 +243,7 @@ const AboutPage = () => {
     type="button"
     onClick={() => setRating(num)}
     aria-label={`Rate ${num} stars`}
-    className={`p-1.5 rounded-lg border transition-colors ${rating >= num ? "border-[#C5A66A] text-[#C5A66A] bg-[#FAF6EE]" : "border-[#E8E3F2] text-[#9892A6] bg-white/60"}`}
+    className={`p-2 min-h-[40px] min-w-[40px] flex items-center justify-center rounded-lg border transition-colors ${rating >= num ? "border-[#C5A66A] text-[#C5A66A] bg-[#FAF6EE]" : "border-[#E8E3F2] text-[#9892A6] bg-white/60"}`}
   >
                     <Star className="h-4 w-4 fill-current" />
                   </button>)}

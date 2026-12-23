@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link, NavLink, Outlet } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { Menu, X, PhoneCall, Phone, Mail, MapPin, ExternalLink } from "lucide-react";
 import { useHospital } from "../context/HospitalContext";
 import { BrandLogo } from "../components/common/BrandLogo";
@@ -8,7 +8,24 @@ import { getHospitalMapsUrl } from "../utils/maps";
 import { getTelUrl, getMailtoUrl } from "../utils/contact";
 const PublicLayout = () => {
   const { siteContent } = useHospital();
+  const location = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [location.pathname]);
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [mobileOpen]);
   const navLinkClass = ({ isActive }) => `text-sm font-medium leading-[1.4] transition-colors whitespace-nowrap shrink-0 py-1.5 border-b-2 ${isActive ? "text-[#6956A5] border-[#6956A5]" : "text-[#292344] border-transparent hover:text-[#6956A5] hover:border-[#A78BFA]"}`;
   return <div className="min-h-screen flex flex-col luxury-glass-canvas text-[#292344] relative overflow-x-clip">
       {
@@ -27,7 +44,7 @@ const PublicLayout = () => {
     /* Strict 3-Zone Top Bar Contract with Frosted Glassmorphism */
   }
       <header className="sticky top-0 z-40 glass-navbar no-print">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4 lg:gap-8">
           {
     /* Zone 1: Custom brand crest + clean wordmark */
   }
@@ -42,7 +59,7 @@ const PublicLayout = () => {
           {
     /* Zone 2: 5 concise single-line nav links */
   }
-          <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-7">
+          <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-5 lg:gap-7">
             <NavLink to="/" end className={navLinkClass}>
               Home
             </NavLink>
@@ -96,7 +113,8 @@ const PublicLayout = () => {
     type="button"
     onClick={() => setMobileOpen((prev) => !prev)}
     aria-label={mobileOpen ? "Close menu" : "Open menu"}
-    className="md:hidden glass-btn p-2 rounded-xl text-[#292344]"
+    aria-expanded={mobileOpen}
+    className="md:hidden glass-btn p-2.5 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[#292344]"
   >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -106,27 +124,30 @@ const PublicLayout = () => {
         {
     /* Frosted Glass Mobile Drawer */
   }
-        {mobileOpen && <div className="md:hidden bg-white/88 backdrop-blur-xl border-t border-white/85 px-4 py-4 space-y-1.5 shadow-[0_12px_32px_rgba(105,86,165,0.12)]">
+        {mobileOpen && <div className="md:hidden bg-white/95 backdrop-blur-xl border-t border-white/85 px-4 py-4 space-y-1 max-h-[calc(100dvh-4rem)] overflow-y-auto shadow-[0_12px_32px_rgba(105,86,165,0.12)]">
             {[
     { to: "/", label: "Home" },
     { to: "/services", label: "ENT Services" },
     { to: "/doctors", label: "Doctors Directory" },
     { to: "/about", label: "About Hospital" },
     { to: "/blog", label: "Health Education" },
+    { to: "/gallery", label: "Clinical Gallery" },
     { to: "/faq", label: "FAQs" },
-    { to: "/contact", label: "Contact Us" }
+    { to: "/emergency", label: "Emergency Care" },
+    { to: "/contact", label: "Contact Us" },
+    { to: "/login", label: "Patient & Staff Login" }
   ].map((item) => <Link
     key={item.to}
     to={item.to}
     onClick={() => setMobileOpen(false)}
-    className="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-[#292344] hover:bg-[#EDE9FE]/70 hover:text-[#6956A5] transition-colors"
+    className="flex items-center min-h-[44px] px-3.5 py-2.5 rounded-xl text-sm font-medium text-[#292344] hover:bg-[#EDE9FE]/70 hover:text-[#6956A5] transition-colors"
   >
                 {item.label}
               </Link>)}
             <Link
     to="/book-appointment"
     onClick={() => setMobileOpen(false)}
-    className="block w-full text-center px-4 py-2.5 rounded-full glass-pill-primary text-sm font-semibold leading-[1.4] mt-3"
+    className="flex items-center justify-center min-h-[44px] w-full text-center px-4 py-2.5 rounded-full glass-pill-primary text-sm font-semibold leading-[1.4] mt-3"
   >
               Book Appointment
             </Link>
@@ -236,8 +257,8 @@ const PublicLayout = () => {
           </div>
 
           <div className="pt-3.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs font-normal leading-[1.4] text-[#9892A6]">
-            <p>© 2026 {siteContent.hospitalName}. All demonstration clinical profiles and schedules are simulated.</p>
-            <p className="sm:pr-12 xl:pr-0">
+            <p className="break-words">© 2026 {siteContent.hospitalName}. All demonstration clinical profiles and schedules are simulated.</p>
+            <p className="pr-14 sm:pr-12 xl:pr-0 break-words">
               Frontend-only demonstration — localStorage records and simulated billing are not for real clinical use.
             </p>
           </div>

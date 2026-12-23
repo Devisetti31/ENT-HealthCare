@@ -31,7 +31,7 @@ const DoctorAppointments = () => {
       </div>
 
       <div className="glass-card-strong rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-1 p-1 bg-[#F3F0FA]/80 rounded-xl border border-[#E8E3F2]">
+        <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F3F0FA]/80 rounded-xl border border-[#E8E3F2]">
           {[
     { key: "daily", label: "Today" },
     { key: "weekly", label: "This Week" },
@@ -138,7 +138,7 @@ const DoctorAppointments = () => {
         </div>}
 
       {detailApt && <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/35 backdrop-blur-sm p-4">
-          <div className="glass-modal rounded-2xl max-w-md w-full p-6 space-y-3 text-sm">
+          <div className="glass-modal rounded-2xl max-w-md w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6 space-y-3 text-sm break-words">
             <h3 className="font-display text-lg font-bold text-[#292344]">
               Visit Details — {detailApt.id}
             </h3>

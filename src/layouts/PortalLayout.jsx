@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, NavLink, Outlet, useNavigate, useLocation } from "react-router-dom";
 import {
   LayoutDashboard,
@@ -72,6 +72,22 @@ const PortalLayout = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  useEffect(() => {
+    setSidebarOpen(false);
+  }, [location.pathname]);
+  useEffect(() => {
+    if (!sidebarOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") setSidebarOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [sidebarOpen]);
   if (!currentUser) return null;
   const navItems = ROLE_NAV[currentUser.role] || [];
   const unreadCount = notifications.filter(
@@ -93,7 +109,7 @@ const PortalLayout = () => {
     aria-hidden="true"
   />
       <div
-    className="pointer-events-none fixed bottom-10 left-72 h-72 w-72 rounded-full bg-[#A78BFA]/10 blur-3xl -z-0"
+    className="pointer-events-none hidden lg:block fixed bottom-10 left-72 h-72 w-72 rounded-full bg-[#A78BFA]/10 blur-3xl -z-0"
     aria-hidden="true"
   />
 
@@ -156,16 +172,16 @@ const PortalLayout = () => {
     className="fixed inset-0 bg-[#292344]/35 backdrop-blur-sm"
     onClick={() => setSidebarOpen(false)}
   />
-          <aside className="relative z-10 w-64 bg-white/90 backdrop-blur-xl h-full flex flex-col border-r border-white/85 shadow-xl">
-            <div className="h-16 px-4 flex items-center justify-between border-b border-[#E8E3F2]">
-              <span className="font-display text-base font-bold text-[#292344]">
+          <aside className="relative z-10 w-64 max-w-[calc(100vw-3rem)] bg-white/95 backdrop-blur-xl h-dvh flex flex-col border-r border-white/85 shadow-xl">
+            <div className="h-16 px-4 flex items-center justify-between gap-2 border-b border-[#E8E3F2]">
+              <span className="font-display text-base font-bold text-[#292344] truncate">
                 {ROLE_LABELS[currentUser.role]}
               </span>
               <button
     type="button"
     onClick={() => setSidebarOpen(false)}
     aria-label="Close portal menu"
-    className="glass-btn p-1.5 rounded-lg text-[#292344]"
+    className="glass-btn p-2 min-h-[40px] min-w-[40px] flex items-center justify-center rounded-lg text-[#292344] shrink-0"
   >
                 <X className="h-4 w-4" />
               </button>
@@ -176,16 +192,20 @@ const PortalLayout = () => {
     to={item.to}
     end={item.end}
     onClick={() => setSidebarOpen(false)}
-    className={({ isActive }) => `flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium ${isActive ? "bg-[#EDE9FE]/80 text-[#6956A5] border border-[#A78BFA]/45" : "text-[#292344] hover:bg-[#F3F0FA]"}`}
+    className={({ isActive }) => `flex items-center gap-2.5 min-h-[44px] px-3.5 py-2.5 rounded-xl text-sm font-medium ${isActive ? "bg-[#EDE9FE]/80 text-[#6956A5] border border-[#A78BFA]/45" : "text-[#292344] hover:bg-[#F3F0FA]"}`}
   >
                   {item.icon}
-                  <span>{item.label}</span>
+                  <span className="truncate">{item.label}</span>
                 </NavLink>)}
             </nav>
             <div className="p-4 border-t border-[#E8E3F2] space-y-2">
+              <div className="px-2.5 py-1.5 rounded-xl bg-[#F3F0FA]/70 border border-[#E8E3F2]">
+                <p className="text-xs font-semibold text-[#292344] truncate">{currentUser.name}</p>
+                <p className="text-xs text-[#77718A] truncate">{currentUser.email}</p>
+              </div>
               <Link
     to="/"
-    className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-[#292344] hover:bg-[#F3F0FA]"
+    className="flex items-center gap-2 min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium text-[#292344] hover:bg-[#F3F0FA]"
   >
                 <ArrowLeft className="h-3.5 w-3.5" />
                 <span>Public Website</span>
@@ -193,7 +213,7 @@ const PortalLayout = () => {
               <button
     type="button"
     onClick={handleLogout}
-    className="w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-[#C94C5C] hover:bg-[#FDF2F3]"
+    className="w-full flex items-center gap-2 min-h-[40px] px-3 py-2 rounded-xl text-xs font-medium text-[#C94C5C] hover:bg-[#FDF2F3]"
   >
                 <LogOut className="h-3.5 w-3.5" />
                 <span>Sign Out</span>
@@ -206,39 +226,39 @@ const PortalLayout = () => {
     /* Main Content Viewport */
   }
       <div className="flex-1 flex flex-col min-w-0 relative z-10">
-        <header className="sticky top-0 z-30 h-16 glass-navbar px-4 sm:px-8 flex items-center justify-between gap-4 no-print">
-          <div className="flex items-center gap-3 min-w-0">
+        <header className="sticky top-0 z-30 h-16 glass-navbar px-3 sm:px-8 flex items-center justify-between gap-2 sm:gap-4 no-print">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
             <button
     type="button"
     onClick={() => setSidebarOpen(true)}
     aria-label="Open sidebar navigation"
-    className="lg:hidden glass-btn p-2 rounded-xl text-[#292344]"
+    className="lg:hidden glass-btn p-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[#292344] shrink-0"
   >
               <Menu className="h-4 w-4" />
             </button>
-            <div className="flex items-center gap-2 text-sm text-[#77718A] truncate">
-              <span className="font-medium text-[#292344]">{ROLE_LABELS[currentUser.role]}</span>
-              <span aria-hidden="true">/</span>
-              <span className="truncate">{activeItem?.label || "Overview"}</span>
+            <div className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-[#77718A] min-w-0">
+              <span className="font-medium text-[#292344] truncate">{ROLE_LABELS[currentUser.role]}</span>
+              <span className="hidden sm:inline" aria-hidden="true">/</span>
+              <span className="hidden sm:inline truncate">{activeItem?.label || "Overview"}</span>
             </div>
           </div>
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             {currentUser.role === "patient" && <Link
     to="/book-appointment"
-    text-sm
+    className="glass-pill-primary inline-flex items-center px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap shrink-0"
   >
                 Book Visit
               </Link>}
             <Link
     to="/"
-    text-sm
+    className="glass-btn inline-flex items-center px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-semibold text-[#292344] whitespace-nowrap shrink-0"
   >
-              Hospital Home
+              Home
             </Link>
           </div>
         </header>
 
-        <main className="flex-1 p-4 sm:p-8 max-w-[1280px] w-full mx-auto">
+        <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 max-w-[1280px] w-full mx-auto">
           <Outlet />
         </main>
       </div>

@@ -58,34 +58,34 @@ const AdminDashboard = () => {
       {
     /* 6 KPI Cards */
   }
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-        <div className="glass-card rounded-2xl p-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Total Patients</p>
-          <p className="font-mono text-2xl font-bold text-[#292344] mt-1 tabular-nums">{patients.length}</p>
+          <p className="font-mono text-xl sm:text-2xl font-bold text-[#292344] mt-1 tabular-nums">{patients.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Active Doctors</p>
-          <p className="font-mono text-2xl font-bold text-[#292344] mt-1 tabular-nums">
+          <p className="font-mono text-xl sm:text-2xl font-bold text-[#292344] mt-1 tabular-nums">
             {doctors.filter((d) => d.active).length}
           </p>
         </div>
-        <div className="glass-card rounded-2xl p-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Appointments</p>
-          <p className="font-mono text-2xl font-bold text-[#6956A5] mt-1 tabular-nums">{appointments.length}</p>
+          <p className="font-mono text-xl sm:text-2xl font-bold text-[#6956A5] mt-1 tabular-nums">{appointments.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Today&apos;s Visits</p>
-          <p className="font-mono text-2xl font-bold text-[#6956A5] mt-1 tabular-nums">{todayCount}</p>
+          <p className="font-mono text-xl sm:text-2xl font-bold text-[#6956A5] mt-1 tabular-nums">{todayCount}</p>
         </div>
-        <div className="glass-card rounded-2xl p-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Paid Invoices (Demo)</p>
-          <p className="font-mono text-xl font-bold text-[#23866A] mt-1 tabular-nums">
+          <p className="font-mono text-lg sm:text-xl font-bold text-[#23866A] mt-1 tabular-nums break-words">
             {formatCurrency(totalRevenue)}
           </p>
         </div>
-        <div className="glass-card rounded-2xl p-4">
+        <div className="glass-card rounded-2xl p-3.5 sm:p-4 min-w-0">
           <p className="text-xs text-[#77718A]">Pending Balances</p>
-          <p className="font-mono text-xl font-bold text-[#D69A35] mt-1 tabular-nums">
+          <p className="font-mono text-lg sm:text-xl font-bold text-[#D69A35] mt-1 tabular-nums break-words">
             {formatCurrency(pendingTotal)}
           </p>
         </div>
@@ -95,7 +95,7 @@ const AdminDashboard = () => {
     /* Charts */
   }
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="glass-card-strong rounded-2xl p-6">
+        <div className="glass-card-strong rounded-2xl p-4 sm:p-6 min-w-0">
           <h2 className="font-display text-base font-bold text-[#292344] mb-1">
             Monthly Revenue Trend (Mock Clinical Data)
           </h2>
@@ -113,7 +113,7 @@ const AdminDashboard = () => {
           </div>
         </div>
 
-        <div className="glass-card-strong rounded-2xl p-6">
+        <div className="glass-card-strong rounded-2xl p-4 sm:p-6 min-w-0">
           <h2 className="font-display text-base font-bold text-[#292344] mb-1">
             Department Appointment Analytics (Mock Data)
           </h2>
@@ -132,7 +132,7 @@ const AdminDashboard = () => {
         </div>
       </div>
 
-      <div className="glass-card-strong rounded-2xl p-6">
+      <div className="glass-card-strong rounded-2xl p-4 sm:p-6 min-w-0">
         <h2 className="font-display text-base font-bold text-[#292344] mb-1">
           Cumulative Patient Growth (Mock Data)
         </h2>

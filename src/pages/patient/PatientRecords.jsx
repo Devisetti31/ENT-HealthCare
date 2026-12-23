@@ -68,7 +68,7 @@ const PatientRecords = () => {
   }
       <form onSubmit={handleUpload} className="glass-card-strong rounded-2xl p-6 space-y-4">
         <h2 className="font-display text-base font-bold text-[#292344]">Add Local Document</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div>
             <label className="block text-[13px] leading-[1.4] font-medium text-[#292344] mb-1">Document Title</label>
             <input

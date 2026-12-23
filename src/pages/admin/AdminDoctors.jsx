@@ -175,8 +175,8 @@ const AdminDoctors = () => {
     className="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
   />
             </div>
-            <div className="flex items-center gap-3">
-              <label text-sm>
+            <div className="flex flex-wrap items-center gap-3">
+              <label className="glass-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#292344] cursor-pointer min-h-[40px]">
                 <Upload className="h-3.5 w-3.5 text-[#6956A5]" />
                 <span>Upload Photo</span>
                 <input type="file" accept="image/*" onChange={handlePhotoUpload} className="hidden" />
@@ -184,11 +184,11 @@ const AdminDoctors = () => {
               {avatar && <span className="text-xs font-medium text-[#23866A]">Photo attached</span>}
             </div>
           </div>
-          <div className="flex justify-end gap-2">
+          <div className="flex flex-wrap justify-end gap-2">
             <button
     type="button"
     onClick={() => setShowForm(false)}
-    font-semibold
+    className="glass-btn px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[40px]"
   >
               Cancel
             </button>
@@ -224,7 +224,7 @@ const AdminDoctors = () => {
       src={doc.avatar}
       alt={doc.name}
       fallbackTitle={doc.name}
-      className="h-10 w-10 rounded-xl object-cover shrink-0 border border-[#E8E3F2]"
+      className="h-10 w-10 rounded-xl object-cover object-top shrink-0 border border-[#E8E3F2]"
     />
                         <div>
                           <p className="font-semibold text-[#292344]">{doc.name}</p>

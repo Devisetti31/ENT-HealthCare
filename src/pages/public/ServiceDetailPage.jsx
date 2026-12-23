@@ -134,9 +134,9 @@ const ServiceDetailPage = () => {
     src={specialist.avatar}
     alt={specialist.name}
     fallbackTitle={specialist.name}
-    className="h-20 w-20 rounded-2xl object-cover shrink-0 border border-white/90 shadow-xs"
+    className="h-20 w-20 rounded-2xl object-cover object-top shrink-0 border border-white/90 shadow-xs"
   />
-            <div>
+            <div className="min-w-0">
               <p className="text-xs font-medium text-[#6956A5]">Lead Specialist for {service.name}</p>
               <h3 className="font-sans text-xl font-bold text-[#292344]">{specialist.name}</h3>
               <p className="text-sm text-[#77718A]">
@@ -144,16 +144,16 @@ const ServiceDetailPage = () => {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto shrink-0">
             <Link
     to={`/doctors/${specialist.id}`}
-    className="glass-btn px-5 py-2 rounded-full text-sm font-semibold text-[#292344]"
+    className="glass-btn px-5 py-2.5 rounded-full text-sm font-semibold text-[#292344] text-center flex-1 sm:flex-none whitespace-nowrap"
   >
               View Doctor Profile
             </Link>
             <Link
     to={`/book-appointment?department=${service.departmentId}&doctor=${specialist.id}&service=${encodeURIComponent(service.name)}`}
-    className="glass-pill-primary px-5 py-2 rounded-full text-sm font-semibold"
+    className="glass-pill-primary px-5 py-2.5 rounded-full text-sm font-semibold text-center flex-1 sm:flex-none whitespace-nowrap"
   >
               Book With Specialist
             </Link>

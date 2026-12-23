@@ -23,7 +23,7 @@ const DoctorPatients = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-5 glass-card-strong rounded-2xl p-4 space-y-4">
+        <div className="lg:col-span-5 min-w-0 glass-card-strong rounded-2xl p-4 space-y-4">
           <div className="relative">
             <Search className="h-4 w-4 text-[#77718A] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
@@ -49,7 +49,7 @@ const DoctorPatients = () => {
           </div>
         </div>
 
-        <div className="lg:col-span-7 bg-white border border-[#E8E3F2] rounded-2xl p-6 space-y-6 shadow-[0_8px_32px_rgba(105,86,165,0.06)]">
+        <div className="lg:col-span-7 min-w-0 bg-white border border-[#E8E3F2] rounded-2xl p-5 sm:p-6 space-y-6 shadow-[0_8px_32px_rgba(105,86,165,0.06)]">
           {selectedPatient ? <>
               <div className="border-b border-[#E8E3F2] pb-4">
                 <p className="font-mono text-xs text-[#6956A5] font-semibold">{selectedPatient.id}</p>
@@ -67,8 +67,8 @@ const DoctorPatients = () => {
                   Appointment History ({patientApts.length})
                 </h3>
                 {patientApts.length === 0 ? <p className="text-xs text-[#77718A]">No visits recorded.</p> : <div className="space-y-2 text-xs">
-                    {patientApts.map((a) => <div key={a.id} className="p-3 rounded-xl bg-[#FAF9FF] border border-[#E8E3F2] flex justify-between">
-                        <div>
+                    {patientApts.map((a) => <div key={a.id} className="p-3 rounded-xl bg-[#FAF9FF] border border-[#E8E3F2] flex flex-wrap items-center justify-between gap-2">
+                        <div className="min-w-0">
                           <p className="font-semibold text-[#292344]">{a.serviceName || a.departmentName}</p>
                           <p className="text-[#77718A]">{a.doctorName} · {formatDate(a.date)} {a.timeSlot}</p>
                         </div>

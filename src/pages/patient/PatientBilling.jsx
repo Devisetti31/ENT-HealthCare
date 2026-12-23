@@ -74,7 +74,7 @@ const PatientBilling = () => {
                     {inv.status === "Pending" && <button
     type="button"
     onClick={() => setPayingInv(inv)}
-    text-sm
+    className="glass-pill-primary inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold"
   >
                         <CreditCard className="h-3.5 w-3.5" />
                         <span>Pay Now</span>
@@ -87,7 +87,7 @@ const PatientBilling = () => {
       </div>
 
       {payingInv && <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/35 backdrop-blur-sm p-4">
-          <div className="glass-modal rounded-2xl max-w-md w-full p-6 space-y-4">
+          <div className="glass-modal rounded-2xl max-w-md w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6 space-y-4">
             <h3 className="font-display text-lg font-bold text-[#292344]">
               Simulated Payment — {payingInv.id}
             </h3>
@@ -108,7 +108,7 @@ const PatientBilling = () => {
             <p className="text-xs text-[#77718A]">
               Demo action only — no financial credentials are collected or transmitted.
             </p>
-            <div className="flex justify-end gap-2 pt-2">
+            <div className="flex flex-wrap justify-end gap-2 pt-2">
               <button
     type="button"
     onClick={() => setPayingInv(null)}

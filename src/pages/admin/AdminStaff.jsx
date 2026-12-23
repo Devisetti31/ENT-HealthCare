@@ -34,7 +34,7 @@ const AdminStaff = () => {
 
       <form onSubmit={handleAdd} className="glass-card-strong rounded-2xl p-6 space-y-4">
         <h2 className="font-display text-base font-bold text-[#292344]">Add Staff Account</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <input
     type="text"
     placeholder="Full Name"

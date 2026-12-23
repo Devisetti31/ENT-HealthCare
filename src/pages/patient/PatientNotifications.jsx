@@ -16,7 +16,7 @@ const PatientNotifications = () => {
         <button
     type="button"
     onClick={markAllNotificationsRead}
-    text-sm
+    className="glass-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[40px]"
   >
           <CheckCheck className="h-4 w-4 text-[#6956A5]" />
           <span>Mark All Read</span>
@@ -28,13 +28,13 @@ const PatientNotifications = () => {
     key={n.id}
     className={`p-5 flex items-start justify-between gap-4 transition-colors ${n.read ? "bg-white/75" : "bg-[#EDE9FE]/55"}`}
   >
-            <div className="flex items-start gap-3">
+            <div className="flex items-start gap-3 min-w-0">
               <Bell className={`h-4 w-4 mt-1 shrink-0 ${n.read ? "text-[#9892A6]" : "text-[#6956A5]"}`} />
-              <div>
-                <p className="text-sm font-semibold text-[#292344]">
+              <div className="min-w-0">
+                <p className="text-sm font-semibold text-[#292344] break-words">
                   {n.title} {!n.read && <span className="text-xs font-normal text-[#6956A5]">· Unread</span>}
                 </p>
-                <p className="text-sm text-[#77718A] mt-0.5">{n.message}</p>
+                <p className="text-sm text-[#77718A] mt-0.5 break-words">{n.message}</p>
                 <p className="text-xs text-[#9892A6] mt-1 font-mono">{n.createdAt} · {n.type}</p>
               </div>
             </div>

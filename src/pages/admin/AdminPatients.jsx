@@ -80,7 +80,7 @@ const AdminPatients = () => {
       </div>
 
       <div className="glass-card-strong rounded-2xl p-4 flex flex-wrap gap-3">
-        <div className="relative flex-1 min-w-[220px] max-w-sm">
+        <div className="relative w-full sm:flex-1 sm:min-w-[220px] max-w-sm">
           <Search className="h-4 w-4 text-[#9892A6] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
     type="text"
@@ -143,11 +143,11 @@ const AdminPatients = () => {
               <option value="Other">Other</option>
             </select>
           </div>
-          <div className="flex justify-end gap-2">
+          <div className="flex flex-wrap justify-end gap-2">
             <button
     type="button"
     onClick={() => setShowForm(false)}
-    font-semibold
+    className="glass-btn px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[40px]"
   >
               Cancel
             </button>
@@ -192,7 +192,7 @@ const AdminPatients = () => {
       </div>
 
       {viewPatient && <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/35 backdrop-blur-sm p-4">
-          <div className="glass-modal rounded-2xl max-w-md w-full p-6 space-y-2.5 text-sm">
+          <div className="glass-modal rounded-2xl max-w-md w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6 space-y-2.5 text-sm break-words">
             <h3 className="font-display text-lg font-bold text-[#292344]">{viewPatient.name}</h3>
             <p className="font-mono text-xs font-semibold text-[#6956A5]">{viewPatient.id}</p>
             <p className="text-[#292344]"><strong className="text-[#77718A] font-medium">DOB / Gender:</strong> {viewPatient.dob} · {viewPatient.gender}</p>

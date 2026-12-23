@@ -65,23 +65,23 @@ const HomePage = () => {
         <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6 py-14 lg:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
-              <div className="glass-card-strong p-6 sm:p-8 lg:p-9">
-                <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.02em] leading-[1.4] text-[#6956A5] mb-3.5">
-                  <Sparkles className="h-3.5 w-3.5 text-[#C5A66A]" />
+              <div className="glass-card-strong p-5 sm:p-8 lg:p-9">
+                <p className="inline-flex items-start sm:items-center gap-2 text-xs font-semibold tracking-[0.02em] leading-[1.4] text-[#6956A5] mb-3.5">
+                  <Sparkles className="h-3.5 w-3.5 text-[#C5A66A] shrink-0 mt-0.5 sm:mt-0" />
                   <span>{siteContent.announcementBanner}</span>
                 </p>
-                <h1 className="font-display text-[clamp(2rem,3vw,2.5rem)] font-bold leading-[1.15] tracking-tight text-[#292344] mb-5">
+                <h1 className="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-bold leading-[1.15] tracking-tight text-[#292344] mb-5">
                   {siteContent.heroHeadline}
                 </h1>
-                <p className="text-base text-[#77718A] leading-[1.65] mb-8 max-w-xl">
+                <p className="text-base text-[#77718A] leading-[1.65] mb-7 max-w-xl">
                   {siteContent.heroSubheadline}
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3.5">
+                <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3">
                   <Link
     to="/book-appointment"
     onMouseEnter={() => prefetchRoute("/book-appointment")}
-    className="glass-pill-primary inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0"
+    className="glass-pill-primary inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0 w-full sm:w-auto"
   >
                     <Calendar className="h-4 w-4" />
                     <span>Book Appointment</span>
@@ -89,14 +89,14 @@ const HomePage = () => {
                   <Link
     to="/doctors"
     onMouseEnter={() => prefetchRoute("/doctors")}
-    className="glass-btn inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0"
+    className="glass-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0 w-full sm:w-auto"
   >
                     <span>Find a Doctor</span>
                     <ArrowRight className="h-4 w-4 text-[#6956A5]" />
                   </Link>
                   <Link
     to="/search"
-    className="inline-flex items-center gap-1.5 text-sm font-medium text-[#6956A5] hover:text-[#574591] px-2 py-2 whitespace-nowrap shrink-0"
+    className="inline-flex items-center justify-center sm:justify-start gap-1.5 text-sm font-medium text-[#6956A5] hover:text-[#574591] px-2 py-2.5 min-h-[44px] whitespace-nowrap shrink-0"
   >
                     <Search className="h-4 w-4" />
                     <span>Search Clinic</span>
@@ -142,30 +142,30 @@ const HomePage = () => {
           {
     /* 4-column Frosted Glass Hospital Statistics Strip */
   }
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 pt-10 mt-12 border-t border-white/80">
-            <div className="glass-card px-5 py-4">
-              <p className="font-mono text-2xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 pt-8 sm:pt-10 mt-10 sm:mt-12 border-t border-white/80">
+            <div className="glass-card p-4 sm:px-5 sm:py-4">
+              <p className="font-mono text-xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
                 {services.filter((s) => s.published).length}
               </p>
-              <p className="text-sm text-[#77718A] mt-1">Specialized ENT Treatments</p>
+              <p className="text-xs sm:text-sm text-[#77718A] mt-1">Specialized ENT Treatments</p>
             </div>
-            <div className="glass-card px-5 py-4">
-              <p className="font-mono text-2xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
+            <div className="glass-card p-4 sm:px-5 sm:py-4">
+              <p className="font-mono text-xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
                 {doctors.filter((d) => d.active).length}
               </p>
-              <p className="text-sm text-[#77718A] mt-1">Board-Certified ENT Specialists</p>
+              <p className="text-xs sm:text-sm text-[#77718A] mt-1">Board-Certified ENT Specialists</p>
             </div>
-            <div className="glass-card px-5 py-4">
-              <p className="font-mono text-2xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
+            <div className="glass-card p-4 sm:px-5 sm:py-4">
+              <p className="font-mono text-xl sm:text-3xl font-bold text-[#6956A5] tabular-nums">
                 18,400+
               </p>
-              <p className="text-sm text-[#77718A] mt-1">Annual Diagnostic Evaluations</p>
+              <p className="text-xs sm:text-sm text-[#77718A] mt-1">Annual Diagnostic Evaluations</p>
             </div>
-            <div className="glass-card px-5 py-4">
-              <p className="font-mono text-2xl sm:text-3xl font-bold text-[#292344] tabular-nums">
+            <div className="glass-card p-4 sm:px-5 sm:py-4">
+              <p className="font-mono text-xl sm:text-3xl font-bold text-[#292344] tabular-nums">
                 24/7
               </p>
-              <p className="text-sm text-[#77718A] mt-1">Emergency Airway &amp; ENT Triage</p>
+              <p className="text-xs sm:text-sm text-[#77718A] mt-1">Emergency Airway &amp; ENT Triage</p>
             </div>
           </div>
         </div>
@@ -286,7 +286,7 @@ const HomePage = () => {
     fallbackTitle={doc.name}
     width={640}
     height={640}
-    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+    className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col bg-white/45">
@@ -495,7 +495,7 @@ const HomePage = () => {
     /* 7. Emergency Contact Banner */
   }
       <section className="max-w-[1200px] mx-auto px-4 sm:px-6 pb-16">
-        <div className="bg-[#292344]/95 backdrop-blur-md text-white rounded-[24px] p-7 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-white/15 shadow-[0_16px_40px_rgba(41,35,68,0.18)]">
+        <div className="bg-[#292344]/95 backdrop-blur-md text-white rounded-[24px] p-5 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-white/15 shadow-[0_16px_40px_rgba(41,35,68,0.18)]">
           <div className="max-w-2xl">
             <p className="text-xs font-medium text-[#C5A66A] mb-2">
               Urgent ENT Triage · Separate From Routine Appointments
@@ -507,17 +507,17 @@ const HomePage = () => {
               Do not wait for a routine online slot for acute breathing distress, foreign body ingestion, or sudden unilateral hearing loss. Call our 24/7 ENT emergency line or review immediate triage guidance.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
             <a
     href={getTelUrl(siteContent.emergencyPhone)}
-    className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#C94C5C] text-white text-sm font-semibold hover:bg-[#B23B4B] transition-colors whitespace-nowrap"
+    className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#C94C5C] text-white text-sm font-semibold hover:bg-[#B23B4B] transition-colors whitespace-nowrap"
   >
-              <PhoneCall className="h-4 w-4" />
+              <PhoneCall className="h-4 w-4 shrink-0" />
               <span>{siteContent.emergencyPhone}</span>
             </a>
             <Link
     to="/emergency"
-    className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/12 backdrop-blur-md text-white text-sm font-semibold hover:bg-white/20 transition-colors whitespace-nowrap border border-white/20"
+    className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white/12 backdrop-blur-md text-white text-sm font-semibold hover:bg-white/20 transition-colors whitespace-nowrap border border-white/20"
   >
               <span>Emergency Instructions</span>
             </Link>

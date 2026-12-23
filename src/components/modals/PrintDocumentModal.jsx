@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Printer, X } from "lucide-react";
 import { useHospital } from "../../context/HospitalContext";
 import { BrandLogo } from "../common/BrandLogo";
@@ -10,20 +11,34 @@ const PrintDocumentModal = ({
   invoice
 }) => {
   const { siteContent } = useHospital();
-  if (!isOpen || !appointment && !prescription && !invoice) return null;
+  const visible = Boolean(isOpen && (appointment || prescription || invoice));
+  useEffect(() => {
+    if (!visible) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [visible, onClose]);
+  if (!visible) return null;
   return <div
     role="dialog"
     aria-modal="true"
-    className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/40 backdrop-blur-sm p-4 overflow-y-auto"
+    className="fixed inset-0 z-50 flex items-center justify-center bg-[#292344]/40 backdrop-blur-sm p-4"
   >
-      <div className="glass-modal max-w-2xl w-full p-6 sm:p-8 print-surface my-auto animate-page-enter">
-        <div className="flex items-center justify-between border-b border-[#E8E3F2] pb-4 mb-6 no-print">
+      <div className="glass-modal max-w-2xl w-full max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-8 print-surface animate-page-enter">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#E8E3F2] pb-4 mb-6 no-print">
           <h3 className="text-base font-semibold text-[#292344]">Printable Clinical Document</h3>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <button
     type="button"
     onClick={() => window.print()}
-    font-semibold
+    className="glass-pill-primary inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold min-h-[40px]"
   >
               <Printer className="h-4 w-4" />
               <span>Print</span>
@@ -32,7 +47,7 @@ const PrintDocumentModal = ({
     type="button"
     onClick={onClose}
     aria-label="Close print preview"
-    className="glass-btn p-2 rounded-full text-[#77718A] hover:text-[#292344]"
+    className="glass-btn p-2.5 rounded-full text-[#77718A] hover:text-[#292344]"
   >
               <X className="h-4 w-4" />
             </button>
@@ -43,14 +58,14 @@ const PrintDocumentModal = ({
     /* Printable Document Header */
   }
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#E8E3F2] pb-5 mb-6">
-          <div className="space-y-1.5">
+          <div className="space-y-1.5 min-w-0">
             <BrandLogo variant="dark" size="sm" showText showSubtitle subtitleText="Hyderabad Specialty Campus" />
-            <p className="text-xs text-[#77718A]">{siteContent.address}</p>
-            <p className="text-xs text-[#77718A]">
+            <p className="text-xs text-[#77718A] break-words">{siteContent.address}</p>
+            <p className="text-xs text-[#77718A] break-words">
               Front Desk: {siteContent.appointmentPhone} · {siteContent.email}
             </p>
           </div>
-          <div className="text-right">
+          <div className="sm:text-right">
             <p className="text-xs font-medium text-[#77718A]">
               {appointment ? "Appointment Confirmation Receipt" : prescription ? "Sample Demonstration Prescription" : "Simulated Billing Invoice"}
             </p>
@@ -61,7 +76,7 @@ const PrintDocumentModal = ({
         </div>
 
         {appointment && <div className="space-y-4 text-sm">
-            <div className="grid grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
               <div>
                 <p className="text-xs text-[#77718A]">Patient Name</p>
                 <p className="font-semibold text-[#292344]">{appointment.patientName}</p>
@@ -100,7 +115,7 @@ const PrintDocumentModal = ({
             <div className="rounded-xl bg-[#D69A35]/10 border border-[#D69A35]/30 px-3.5 py-2.5 text-xs text-[#292344]">
               Sample Clinical Demonstration Record — Not actual medical advice or a valid pharmacy prescription.
             </div>
-            <div className="grid grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
               <div>
                 <p className="text-xs text-[#77718A]">Patient</p>
                 <p className="font-semibold text-[#292344]">{prescription.patientName}</p>
@@ -116,8 +131,8 @@ const PrintDocumentModal = ({
               <p className="text-xs text-[#77718A] mb-1">Clinical Summary ({formatDate(prescription.date)})</p>
               <p className="text-[#292344]">{prescription.clinicalSummary}</p>
             </div>
-            <div className="bg-white border border-[#E8E3F2] rounded-xl overflow-hidden">
-              <table className="w-full text-left text-xs">
+            <div className="bg-white border border-[#E8E3F2] rounded-xl overflow-x-auto">
+              <table className="w-full min-w-[440px] text-left text-xs">
                 <thead className="bg-[#F3F0FA] text-[#292344] border-b border-[#E8E3F2]">
                   <tr>
                     <th className="py-2.5 px-3 font-medium">Sample Medication</th>
@@ -145,7 +160,7 @@ const PrintDocumentModal = ({
           </div>}
 
         {invoice && <div className="space-y-4 text-sm">
-            <div className="grid grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-white p-4 rounded-xl border border-[#E8E3F2]">
               <div>
                 <p className="text-xs text-[#77718A]">Billed To</p>
                 <p className="font-semibold text-[#292344]">{invoice.patientName}</p>
@@ -159,8 +174,8 @@ const PrintDocumentModal = ({
                 </p>
               </div>
             </div>
-            <div className="bg-white border border-[#E8E3F2] rounded-xl overflow-hidden">
-              <table className="w-full text-left text-xs">
+            <div className="bg-white border border-[#E8E3F2] rounded-xl overflow-x-auto">
+              <table className="w-full min-w-[320px] text-left text-xs">
                 <thead className="bg-[#F3F0FA] text-[#292344] border-b border-[#E8E3F2]">
                   <tr>
                     <th className="py-2.5 px-3 font-medium">Service Description</th>

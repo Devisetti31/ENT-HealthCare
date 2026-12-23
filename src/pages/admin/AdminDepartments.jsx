@@ -104,11 +104,11 @@ const AdminDepartments = () => {
     className="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-[#E8E3F2] bg-[#F3F0FA]/70 text-sm text-[#292344] focus:outline-none focus:border-[#6956A5] focus:bg-white transition-colors"
   />
           </div>
-          <div className="flex justify-end gap-2">
+          <div className="flex flex-wrap justify-end gap-2">
             <button
     type="button"
     onClick={() => setShowForm(false)}
-    font-semibold
+    className="glass-btn px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[40px]"
   >
               Cancel
             </button>

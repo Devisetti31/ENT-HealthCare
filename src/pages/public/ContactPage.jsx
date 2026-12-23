@@ -90,12 +90,12 @@ const ContactPage = () => {
             </div>
             <div className="flex items-start gap-3">
               <Mail className="h-5 w-5 text-[#6956A5] mt-0.5 shrink-0" />
-              <div>
+              <div className="min-w-0">
                 <h2 className="text-base font-semibold leading-[1.4] text-[#292344]">Email</h2>
                 <a
     href={getMailtoUrl(siteContent.email, "Patient Inquiry \u2014 Aurelia ENT Hospital")}
     aria-label={`Email ${siteContent.email}`}
-    className="group inline-flex items-center gap-1.5 text-sm text-[#77718A] hover:text-[#6956A5] transition-colors mt-0.5"
+    className="group inline-flex items-center gap-1.5 text-sm text-[#77718A] hover:text-[#6956A5] transition-colors mt-0.5 break-all"
   >
                   <span className="group-hover:underline underline-offset-2">{siteContent.email}</span>
                 </a>
@@ -242,7 +242,7 @@ const ContactPage = () => {
     /* Clean Campus Location Map Card */
   }
           <div className="glass-card p-6">
-            <div className="flex items-center justify-between mb-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <h3 className="font-display text-base font-bold text-[#292344]">
                 Campus Location &amp; Parking Map
               </h3>
@@ -253,7 +253,7 @@ const ContactPage = () => {
     target="_blank"
     rel="noopener noreferrer"
     aria-label={`Open ${siteContent.address} in Google Maps`}
-    className="group h-52 rounded-2xl bg-gradient-to-br from-[#EDE9FE]/70 to-white/80 border border-white/90 hover:border-[#A78BFA]/70 flex flex-col items-center justify-center p-6 text-center transition-all hover:shadow-[0_10px_28px_rgba(105,86,165,0.12)]"
+    className="group min-h-52 rounded-2xl bg-gradient-to-br from-[#EDE9FE]/70 to-white/80 border border-white/90 hover:border-[#A78BFA]/70 flex flex-col items-center justify-center p-5 sm:p-6 text-center transition-all hover:shadow-[0_10px_28px_rgba(105,86,165,0.12)]"
   >
               <MapPin className="h-8 w-8 text-[#6956A5] mb-2 group-hover:scale-110 transition-transform" />
               <p className="text-sm font-semibold text-[#292344] group-hover:text-[#6956A5] group-hover:underline underline-offset-2 transition-colors">

@@ -22,37 +22,37 @@ const ReceptionistDashboard = () => {
         <div className="flex flex-wrap gap-2">
           <Link
     to="/receptionist/appointments"
-    text-sm
+    className="glass-pill-primary inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap min-h-[40px]"
   >
             New Appointment
           </Link>
           <Link
     to="/receptionist/patients"
-    text-sm
+    className="glass-btn inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap min-h-[40px]"
   >
             Register Patient
           </Link>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
-        <div className="glass-card rounded-2xl p-5">
+      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
+        <div className="glass-card rounded-2xl p-4 sm:p-5">
           <p className="text-xs text-[#77718A]">Today&apos;s Visits</p>
           <p className="font-mono text-2xl font-bold text-[#292344] mt-1 tabular-nums">{todayApts.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-5">
+        <div className="glass-card rounded-2xl p-4 sm:p-5">
           <p className="text-xs text-[#77718A]">New Bookings</p>
           <p className="font-mono text-2xl font-bold text-[#6956A5] mt-1 tabular-nums">{newBookings.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-5">
+        <div className="glass-card rounded-2xl p-4 sm:p-5">
           <p className="text-xs text-[#77718A]">Waiting Patients</p>
           <p className="font-mono text-2xl font-bold text-[#D69A35] mt-1 tabular-nums">{waiting.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-5">
+        <div className="glass-card rounded-2xl p-4 sm:p-5">
           <p className="text-xs text-[#77718A]">Completed Visits</p>
           <p className="font-mono text-2xl font-bold text-[#23866A] mt-1 tabular-nums">{completed.length}</p>
         </div>
-        <div className="glass-card rounded-2xl p-5">
+        <div className="glass-card rounded-2xl p-4 sm:p-5 col-span-2 lg:col-span-1">
           <p className="text-xs text-[#77718A]">Pending Balances</p>
           <p className="font-mono text-2xl font-bold text-[#D69A35] mt-1 tabular-nums">
             {formatCurrency(pendingTotal)}
@@ -91,18 +91,18 @@ const ReceptionistDashboard = () => {
                   <td className="py-3 px-4">
                     <StatusBadge status={apt.status} />
                   </td>
-                  <td className="py-3 px-4 text-right space-x-2">
+                  <td className="py-3 px-4 text-right space-x-2 whitespace-nowrap">
                     {apt.status === "Confirmed" && <button
     type="button"
     onClick={() => updateAppointmentStatus(apt.id, "Checked-In")}
-    text-sm
+    className="glass-pill-primary px-3 py-1.5 rounded-full text-xs font-semibold"
   >
                         Check In Arrival
                       </button>}
                     {apt.status === "Pending" && <button
     type="button"
     onClick={() => updateAppointmentStatus(apt.id, "Confirmed")}
-    text-sm
+    className="glass-btn px-3 py-1.5 rounded-full text-xs font-semibold text-[#292344]"
   >
                         Confirm
                       </button>}

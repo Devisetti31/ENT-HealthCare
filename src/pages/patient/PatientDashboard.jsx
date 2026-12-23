@@ -23,35 +23,35 @@ const PatientDashboard = () => {
       {
     /* Welcome & Profile Summary */
   }
-      <div className="glass-card-strong rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex items-center gap-4">
+      <div className="glass-card-strong rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-center gap-4 min-w-0">
           {patient?.avatar ? <img
     src={patient.avatar}
     alt={patient.name}
-    className="h-14 w-14 rounded-2xl object-cover border border-white/90 shadow-xs"
-  /> : <div className="h-14 w-14 rounded-2xl bg-[#EDE9FE]/85 border border-white/90 flex items-center justify-center text-[#6956A5] shadow-xs">
+    className="h-14 w-14 rounded-2xl object-cover object-top shrink-0 border border-white/90 shadow-xs"
+  /> : <div className="h-14 w-14 rounded-2xl bg-[#EDE9FE]/85 border border-white/90 flex items-center justify-center text-[#6956A5] shrink-0 shadow-xs">
               <User className="h-6 w-6" />
             </div>}
-          <div>
-            <h1 className="font-display text-2xl font-bold text-[#292344]">
+          <div className="min-w-0">
+            <h1 className="font-display text-xl sm:text-2xl font-bold text-[#292344] break-words">
               Welcome back, {patient?.name || currentUser?.name}
             </h1>
-            <p className="text-xs text-[#77718A] font-mono">
+            <p className="text-xs text-[#77718A] font-mono break-words">
               Patient ID: {patient?.id || currentUser?.linkedId} · Blood Group: {patient?.bloodGroup || "O+"} · {patient?.phone}
             </p>
           </div>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 shrink-0">
           <Link
     to="/book-appointment"
-    text-sm
+    className="glass-pill-primary inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap min-h-[40px]"
   >
             <Calendar className="h-3.5 w-3.5" />
             <span>Book New Visit</span>
           </Link>
           <Link
     to="/patient/profile"
-    text-sm
+    className="glass-btn inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap min-h-[40px]"
   >
             Edit Profile
           </Link>

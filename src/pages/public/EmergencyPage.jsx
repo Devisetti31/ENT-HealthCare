@@ -20,7 +20,7 @@ const EmergencyPage = () => {
         <div className="pt-2 flex flex-wrap items-center gap-4">
           <a
     href={getTelUrl(siteContent.emergencyPhone)}
-    className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-[#C94C5C] text-sm font-bold hover:bg-rose-50 transition-colors shadow-sm"
+    className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-[#C94C5C] text-sm font-bold hover:bg-rose-50 transition-colors shadow-sm w-full sm:w-auto text-center"
   >
             <PhoneCall className="h-4 w-4" />
             <span>ENT Triage Desk: {siteContent.emergencyPhone}</span>

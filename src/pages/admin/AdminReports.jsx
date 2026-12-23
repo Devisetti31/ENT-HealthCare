@@ -72,47 +72,49 @@ const AdminReports = () => {
         <button
     type="button"
     onClick={handleExportAppointments}
-    className="glass-pill-primary inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap shrink-0"
+    className="glass-pill-primary inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold w-full sm:w-auto"
   >
-          <Download className="h-4 w-4" />
+          <Download className="h-4 w-4 shrink-0" />
           <span>Export Appointments CSV ({period})</span>
         </button>
         <button
     type="button"
     onClick={handleExportRevenue}
-    className="glass-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap shrink-0"
+    className="glass-btn inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-[#292344] w-full sm:w-auto"
   >
-          <Download className="h-4 w-4 text-[#6956A5]" />
+          <Download className="h-4 w-4 text-[#6956A5] shrink-0" />
           <span>Export Revenue CSV</span>
         </button>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white border border-[#E8E3F2] rounded-2xl p-6 space-y-4 shadow-[0_8px_32px_rgba(105,86,165,0.06)]">
+        <div className="min-w-0 bg-white border border-[#E8E3F2] rounded-2xl p-5 sm:p-6 space-y-4 shadow-[0_8px_32px_rgba(105,86,165,0.06)]">
           <h2 className="font-display text-lg font-bold text-[#292344]">Doctor Performance Overview</h2>
-          <table className="w-full text-left text-sm">
-            <thead className="border-b border-[#E8E3F2] text-xs text-[#77718A]">
-              <tr>
-                <th className="py-2.5 font-medium">Specialist</th>
-                <th className="py-2.5 font-medium text-right">Bookings</th>
-                <th className="py-2.5 font-medium text-right">Completed</th>
-                <th className="py-2.5 font-medium text-right">Projected Fees</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#E8E3F2]">
-              {doctorPerformance.map((row) => <tr key={row.id} className="hover:bg-[#FAF9FF] transition-colors">
-                  <td className="py-2.5 font-medium text-[#292344]">{row.name}</td>
-                  <td className="py-2.5 text-right font-mono text-[#77718A] tabular-nums">{row.total}</td>
-                  <td className="py-2.5 text-right font-mono text-[#77718A] tabular-nums">{row.completed}</td>
-                  <td className="py-2.5 text-right font-mono font-semibold text-[#292344] tabular-nums">
-                    {formatCurrency(row.revenue)}
-                  </td>
-                </tr>)}
-            </tbody>
-          </table>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[380px] text-left text-sm">
+              <thead className="border-b border-[#E8E3F2] text-xs text-[#77718A]">
+                <tr>
+                  <th className="py-2.5 pr-3 font-medium">Specialist</th>
+                  <th className="py-2.5 px-2 font-medium text-right">Bookings</th>
+                  <th className="py-2.5 px-2 font-medium text-right">Completed</th>
+                  <th className="py-2.5 pl-2 font-medium text-right">Projected Fees</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E8E3F2]">
+                {doctorPerformance.map((row) => <tr key={row.id} className="hover:bg-[#FAF9FF] transition-colors">
+                    <td className="py-2.5 pr-3 font-medium text-[#292344]">{row.name}</td>
+                    <td className="py-2.5 px-2 text-right font-mono text-[#77718A] tabular-nums">{row.total}</td>
+                    <td className="py-2.5 px-2 text-right font-mono text-[#77718A] tabular-nums">{row.completed}</td>
+                    <td className="py-2.5 pl-2 text-right font-mono font-semibold text-[#292344] tabular-nums">
+                      {formatCurrency(row.revenue)}
+                    </td>
+                  </tr>)}
+              </tbody>
+            </table>
+          </div>
         </div>
 
-        <div className="glass-card rounded-2xl p-6 space-y-4">
+        <div className="min-w-0 glass-card rounded-2xl p-5 sm:p-6 space-y-4">
           <h2 className="font-display text-lg font-bold text-[#292344]">Department Breakdown &amp; Registrations</h2>
           <div className="space-y-3">
             {deptBreakdown.map((item) => <div key={item.name} className="flex items-center justify-between text-sm py-2.5 border-b border-[#E8E3F2]/80">

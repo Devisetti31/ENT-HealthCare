@@ -49,7 +49,7 @@ const ReceptionistBilling = () => {
         </button>
       </div>
 
-      <div className="glass-card rounded-2xl p-5 flex items-center justify-between">
+      <div className="glass-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-2">
         <span className="text-sm text-[#77718A]">Outstanding Desk Balances (Simulated)</span>
         <span className="font-mono text-xl font-bold text-[#D69A35] tabular-nums">
           {formatCurrency(outstanding)}
@@ -139,7 +139,7 @@ const ReceptionistBilling = () => {
                     {inv.status === "Pending" && <button
     type="button"
     onClick={() => payInvoice(inv.id, "Cash Desk")}
-    text-sm
+    className="glass-pill-primary px-3 py-1.5 rounded-full text-xs font-semibold"
   >
                         Record Desk Payment
                       </button>}

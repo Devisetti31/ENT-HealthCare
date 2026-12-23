@@ -81,7 +81,7 @@ const LoginPage = () => {
       setMode("login");
       setError("");
     }}
-    className={`flex-1 py-2 rounded-lg text-xs font-semibold transition-colors ${mode === "login" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
+    className={`flex-1 py-2.5 px-2 rounded-lg text-[11px] sm:text-xs font-semibold transition-colors min-h-[40px] ${mode === "login" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
   >
               Sign In
             </button>
@@ -91,9 +91,9 @@ const LoginPage = () => {
       setMode("register");
       setError("");
     }}
-    className={`flex-1 py-2 rounded-lg text-xs font-semibold transition-colors ${mode === "register" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
+    className={`flex-1 py-2.5 px-2 rounded-lg text-[11px] sm:text-xs font-semibold transition-colors min-h-[40px] ${mode === "register" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
   >
-              Register Patient
+              Register
             </button>
             <button
     type="button"
@@ -102,7 +102,7 @@ const LoginPage = () => {
       setError("");
       setResetSent(false);
     }}
-    className={`flex-1 py-2 rounded-lg text-xs font-semibold transition-colors ${mode === "forgot" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
+    className={`flex-1 py-2.5 px-2 rounded-lg text-[11px] sm:text-xs font-semibold transition-colors min-h-[40px] ${mode === "forgot" ? "bg-[#6956A5] text-white shadow-xs" : "text-[#292344]"}`}
   >
               Reset Password
             </button>
@@ -295,11 +295,11 @@ const LoginPage = () => {
     onClick={() => handleQuickDemo(item.role)}
     className="w-full text-left p-4 rounded-2xl border border-white/90 bg-white/65 hover:border-[#A78BFA] hover:bg-white/90 transition-all shadow-xs"
   >
-                <div className="flex items-center justify-between mb-1">
+                <div className="flex flex-wrap items-center justify-between gap-1 mb-1">
                   <span className="font-sans text-sm font-bold text-[#292344]">{item.title}</span>
-                  <span className="text-xs font-semibold text-[#6956A5]">Enter Portal →</span>
+                  <span className="text-xs font-semibold text-[#6956A5] whitespace-nowrap">Enter Portal →</span>
                 </div>
-                <p className="font-mono text-[11px] text-[#77718A] mb-1">{item.cred}</p>
+                <p className="font-mono text-[11px] text-[#77718A] mb-1 break-all">{item.cred}</p>
                 <p className="text-xs text-[#292344]/80">{item.desc}</p>
               </button>)}
           </div>

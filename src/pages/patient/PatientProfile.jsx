@@ -66,7 +66,7 @@ const PatientProfile = () => {
           <div>
             <p className="text-sm font-semibold text-[#292344]">{patient.name}</p>
             <p className="text-xs font-mono text-[#77718A] mb-2">ID: {patient.id}</p>
-            <label text-sm>
+            <label className="glass-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#292344] cursor-pointer min-h-[40px]">
               <Upload className="h-3.5 w-3.5 text-[#6956A5]" />
               <span>Upload Profile Photo</span>
               <input type="file" accept="image/*" onChange={handlePhotoUpload} className="hidden" />

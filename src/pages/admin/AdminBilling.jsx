@@ -35,14 +35,14 @@ const AdminBilling = () => {
             <p className="font-mono text-2xl font-bold text-[#D69A35] mt-1 tabular-nums">{formatCurrency(pendingTotal)}</p>
           </div>
         </div>
-        <div className="lg:col-span-7 glass-card-strong rounded-2xl p-5">
+        <div className="lg:col-span-7 min-w-0 glass-card-strong rounded-2xl p-4 sm:p-5">
           <h2 className="font-display text-sm font-bold text-[#292344] mb-3">Payment Status Breakdown</h2>
-          <div className="h-40 rounded-xl bg-gradient-to-br from-white/85 to-[#F3F0FA]/60 border border-[#E8E3F2]/80 p-2">
+          <div className="h-44 rounded-xl bg-gradient-to-br from-white/85 to-[#F3F0FA]/60 border border-[#E8E3F2]/80 p-2">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={summaryChart} layout="vertical">
                 <CartesianGrid strokeDasharray="3 3" stroke="#E8E3F2" />
                 <XAxis type="number" tick={{ fontSize: 11, fill: "#77718A" }} />
-                <YAxis type="category" dataKey="label" width={120} tick={{ fontSize: 11, fill: "#292344" }} />
+                <YAxis type="category" dataKey="label" width={104} tick={{ fontSize: 10, fill: "#292344" }} />
                 <Tooltip
     contentStyle={{
       borderRadius: "12px",
@@ -58,7 +58,7 @@ const AdminBilling = () => {
         </div>
       </div>
 
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         {["All", "Paid", "Pending"].map((tab) => <button
     key={tab}
     type="button"

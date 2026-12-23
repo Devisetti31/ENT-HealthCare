@@ -43,7 +43,7 @@ const DoctorProfilePage = () => {
     priority
     width={640}
     height={640}
-    className="h-48 w-48 rounded-2xl object-cover shrink-0 border border-white/90 shadow-sm"
+    className="h-36 w-36 sm:h-48 sm:w-48 rounded-2xl object-cover object-top shrink-0 border border-white/90 shadow-sm"
   />
 
         <div className="flex-1 space-y-3">
@@ -139,7 +139,7 @@ const DoctorProfilePage = () => {
             </div>
             <div>
               <p className="text-sm font-medium text-[#292344] mb-2">Standard Time Slots:</p>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {doctor.timeSlots.map((slot) => <span
     key={slot}
     className="text-center py-1.5 px-2 rounded-xl bg-white/80 border border-[#E8E3F2] font-mono text-xs text-[#292344] tabular-nums"

@@ -76,14 +76,14 @@ const SearchPage = () => {
           </h2>
           {results.services.length === 0 ? <p className="text-sm text-[#77718A]">No matching services.</p> : <ul className="divide-y divide-[#E8E3F2]/80">
               {results.services.map((s) => <li key={s.id} className="py-2.5">
-                  <Link to={`/services/${s.slug}`} className="flex items-center justify-between group">
-                    <div>
+                  <Link to={`/services/${s.slug}`} className="flex items-center justify-between gap-3 group">
+                    <div className="min-w-0">
                       <p className="text-sm font-semibold text-[#292344] group-hover:text-[#6956A5] transition-colors">
                         {s.name}
                       </p>
                       <p className="text-xs text-[#77718A]">{s.category} Specialty</p>
                     </div>
-                    <ArrowRight className="h-4 w-4 text-[#6956A5]" />
+                    <ArrowRight className="h-4 w-4 text-[#6956A5] shrink-0" />
                   </Link>
                 </li>)}
             </ul>}
@@ -98,8 +98,8 @@ const SearchPage = () => {
           </h2>
           {results.doctors.length === 0 ? <p className="text-sm text-[#77718A]">No matching specialists.</p> : <ul className="divide-y divide-[#E8E3F2]/80">
               {results.doctors.map((d) => <li key={d.id} className="py-2.5">
-                  <Link to={`/doctors/${d.id}`} className="flex items-center justify-between group">
-                    <div>
+                  <Link to={`/doctors/${d.id}`} className="flex items-center justify-between gap-3 group">
+                    <div className="min-w-0">
                       <p className="text-sm font-semibold text-[#292344] group-hover:text-[#6956A5] transition-colors">
                         {d.name}
                       </p>
@@ -107,7 +107,7 @@ const SearchPage = () => {
                         {d.specialization} · {formatCurrency(d.consultationFee)}
                       </p>
                     </div>
-                    <ArrowRight className="h-4 w-4 text-[#6956A5]" />
+                    <ArrowRight className="h-4 w-4 text-[#6956A5] shrink-0" />
                   </Link>
                 </li>)}
             </ul>}

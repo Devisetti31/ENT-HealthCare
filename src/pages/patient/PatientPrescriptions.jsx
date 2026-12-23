@@ -37,7 +37,7 @@ const PatientPrescriptions = () => {
                 <button
     type="button"
     onClick={() => setPrintRx(rx)}
-    text-sm
+    className="glass-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold text-[#292344] min-h-[40px]"
   >
                   <Printer className="h-3.5 w-3.5 text-[#6956A5]" />
                   <span>Print Prescription</span>

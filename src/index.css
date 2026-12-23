@@ -60,6 +60,10 @@
 }
 
 @layer base {
+  *, ::before, ::after {
+    box-sizing: border-box;
+  }
+
   html, body {
     font-family: var(--font-primary);
     font-size: clamp(0.875rem, 0.95vw, 0.9375rem);
@@ -69,6 +73,14 @@
     background-color: #FAF9FF;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
+  }
+
+  img, picture, video, canvas, svg {
+    max-width: 100%;
+  }
+
+  img {
+    height: auto;
   }
 
   h1, h2, h3, h4, h5, .font-display, .font-sans {
@@ -253,6 +265,16 @@
 .cv-auto {
   content-visibility: auto;
   contain-intrinsic-size: auto 480px;
+}
+
+@media (max-width: 640px) {
+  .glass-card,
+  .glass-card-strong,
+  .glass-navbar,
+  .glass-sidebar {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

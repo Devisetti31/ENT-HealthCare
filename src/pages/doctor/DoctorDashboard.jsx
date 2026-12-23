@@ -28,16 +28,16 @@ const DoctorDashboard = () => {
             {doctor.location} · Hours: {doctor.consultationHours}
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <Link
     to="/doctor/appointments"
-    text-sm
+    className="glass-pill-primary inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap min-h-[40px]"
   >
             Manage Appointments
           </Link>
           <Link
     to="/doctor/schedule"
-    text-sm
+    className="glass-btn inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold text-[#292344] whitespace-nowrap min-h-[40px]"
   >
             Edit Schedule
           </Link>
@@ -67,7 +67,7 @@ const DoctorDashboard = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-7 glass-card-strong rounded-2xl p-6">
+        <div className="lg:col-span-7 min-w-0 glass-card-strong rounded-2xl p-5 sm:p-6">
           <h2 className="font-display text-lg font-bold text-[#292344] mb-1">
             Weekly Consultation Volume (Demo)
           </h2>
@@ -94,16 +94,16 @@ const DoctorDashboard = () => {
           </div>
         </div>
 
-        <div className="lg:col-span-5 glass-card rounded-2xl p-6 space-y-4">
-          <div className="flex items-center justify-between">
+        <div className="lg:col-span-5 min-w-0 glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div className="flex items-center justify-between gap-2">
             <h2 className="font-display text-lg font-bold text-[#292344]">Recent Activity</h2>
             <Link to="/doctor/appointments" className="text-xs font-semibold text-[#6956A5] hover:underline whitespace-nowrap shrink-0">
               View All
             </Link>
           </div>
           <div className="divide-y divide-[#E8E3F2]/80 bg-white/75 rounded-xl border border-[#E8E3F2]/80 px-4">
-            {myApts.slice(0, 5).map((apt) => <div key={apt.id} className="py-3 flex items-center justify-between gap-3">
-                <div>
+            {myApts.slice(0, 5).map((apt) => <div key={apt.id} className="py-3 flex flex-wrap items-center justify-between gap-2">
+                <div className="min-w-0">
                   <p className="text-sm font-semibold text-[#292344]">{apt.patientName}</p>
                   <p className="text-xs text-[#77718A] tabular-nums">
                     {formatDate(apt.date)} · {apt.timeSlot}
